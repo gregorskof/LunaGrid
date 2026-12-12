@@ -12,15 +12,26 @@ links?.querySelectorAll('a').forEach(link => link.addEventListener('click', () =
   menu?.setAttribute('aria-label', 'Open navigation');
 }));
 const preview = document.getElementById('themePreview');
-document.querySelectorAll('[data-theme]').forEach(button => button.addEventListener('click', () => {
-  const dark = button.dataset.theme === 'dark';
-  preview?.classList.toggle('is-dark', dark);
-  document.querySelectorAll('[data-theme]').forEach(b => {
-    const selected = b === button;
-    b.classList.toggle('selected', selected);
-    b.setAttribute('aria-pressed', String(selected));
-  });
+const labels = [...preview.querySelectorAll('[data-sl]')].map(element => ({
+  element, en: element.textContent, sl: element.dataset.sl
 }));
+
+document.querySelectorAll('.theme-switcher').forEach(group => {
+  const options = group.querySelectorAll('button');
+  options.forEach(button => button.addEventListener('click', () => {
+    const { language, theme } = button.dataset;
+    if (language) {
+      preview.lang = language;
+      labels.forEach(label => { label.element.textContent = label[language]; });
+    } else {
+      preview.classList.toggle('is-dark', theme === 'dark');
+    }
+    options.forEach(option => {
+      option.classList.toggle('selected', option === button);
+      option.setAttribute('aria-pressed', String(option === button));
+    });
+  }));
+});
 document.getElementById('year').textContent = new Date().getFullYear();
 
 // Respect reduced motion and preserve full content for users without JS.
