@@ -182,3 +182,30 @@ Modified or added in this update: `crates/ui-egui/src/luna_actions.rs` (new), `c
 
 - `crates/ui-egui/src/luna_ai.rs`, `luna_storage.rs` (new), `luna_attachment.rs` (new), `luna_markdown.rs` (new), `lib.rs`, `services.rs`, `tabs.rs`, `widgets.rs`, `i18n/sl.rs`
 - `apps/gridcraft/src/main.rs`, `README.md`, `NOTICE-LUNAGRID.txt`, `RELEASE-STATUS.md`, `MODIFIED-FILES.md`
+
+## V4 visual update
+
+- `crates/ui-egui/src/theme.rs`, `widgets.rs`, `luna_ai.rs`, `backstage.rs`, `backstage/options.rs`: glass styling, panel transitions and motion.
+- `assets/app-icon/`: original LunaGrid favicon restored; regenerated PNG, ICO, ICNS, SVG derivatives and hashes.
+- `packaging/lunagrid/Build-Setup.ps1`, `wizard-blue.bmp`: retain legal supplement, restore original icon.
+- `legal/`, `V3-LEGAL-REVIEW.md`: retained V3 dependency evidence.
+- `ATTRIBUTION.md`, `NOTICE-LUNAGRID.txt`, `README.md`: updated provenance.
+
+## Final Windows release candidate overlay
+
+- `.gitignore`
+- `ATTRIBUTION.md`
+- `FINAL-RELEASE-INSTRUCTIONS.txt`
+- `INSTALL-WINDOWS.md`
+- `MODIFIED-FILES.md`
+- `NOTICE-LUNAGRID.txt`
+- `README.md`
+- `RELEASE-STATUS.md`
+- `apps/gridcraft/build.rs`
+- `apps/gridcraft/src/build_channel.rs`
+- `apps/gridcraft/src/main.rs`
+- `assets/app-icon/LICENSE.txt`
+- `assets/app-icon/LunaGrid.ico`
+- `assets/app-icon/LunaGrid.png`
+- `packaging/lunagrid/Build-Setup.ps1`
+- `packaging/lunagrid/LunaGrid-Setup.nsi`

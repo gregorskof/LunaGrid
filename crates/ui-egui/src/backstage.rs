@@ -138,6 +138,9 @@ const PROPERTIES: [(&str, &str); 6] = [
 #[derive(Clone, Debug)]
 pub struct Backstage {
     pub page: Page,
+    last_drawn_page: Option<Page>,
+    entered_at: f64,
+    page_at: f64,
     /// Info: property drafts while a field is being edited (committed when it loses focus).
     props: [String; 6],
     /// Focus at the end of the previous frame, before egui clears it on Esc.
@@ -165,6 +168,9 @@ impl Backstage {
     pub fn new(page: Page) -> Backstage {
         Backstage {
             page,
+            last_drawn_page: None,
+            entered_at: crate::monotonic_ms(),
+            page_at: crate::monotonic_ms(),
             props: Default::default(),
             text_edit_focused: false,
             print_scope: PrintScope::ActiveSheets,
@@ -191,18 +197,32 @@ pub fn show(app: &mut SheetApp, ui: &mut Ui) {
     // Esc inside a text field leaves the field; it closes the view only from outside one.
     let typing = bs.text_edit_focused;
     let t = Tokens::get(&ctx);
+    if bs.last_drawn_page != Some(bs.page) {
+        bs.last_drawn_page = Some(bs.page);
+        bs.page_at = crate::monotonic_ms();
+    }
+    let ease = |at: f64| {
+        if !app.ui.animations || ctx.global_style().animation_time <= 0.0 { return 1.0; }
+        let x = ((crate::monotonic_ms()-at)/280.0).clamp(0.0,1.0) as f32;
+        if x < 1.0 { ctx.request_repaint(); }
+        1.0-(1.0-x)*(1.0-x)*(1.0-x)
+    };
+    let nav_reveal = ease(bs.entered_at);
+    let page_reveal = ease(bs.page_at);
+    ctx.data_mut(|d| d.insert_temp(egui::Id::unique("lunagrid.backstage.nav_reveal"), nav_reveal));
     let lang = app.ui.language;
     let mut out = Outcome::default();
     #[cfg(not(target_arch = "wasm32"))]
     let mut exit = false;
     let (nav_bg, nav_text, nav_sel) =
-        if t.dark { (t.accent_soft, t.text, Color32::from_white_alpha(30)) } else { (t.accent, Color32::WHITE, Color32::from_black_alpha(46)) };
+        if t.dark { (t.accent_soft, t.text, Color32::from_white_alpha(30)) } else { (t.accent_soft, t.text, Color32::from_rgb(185,218,241)) };
     egui::Panel::left("backstage_nav")
         .exact_size(NAV_W)
         .resizable(false)
         .frame(egui::Frame::NONE.fill(nav_bg).inner_margin(egui::Margin { left: 0, right: 0, top: 10, bottom: 10 }))
         .show(ui, |ui| {
             ui.spacing_mut().item_spacing.y = 0.0;
+            ui.multiply_opacity(0.40+0.60*nav_reveal);
             if nav_item(ui, Icon::Back, lang.tr("Back"), false, nav_text, nav_sel).clicked() {
                 out.close = true;
             }
@@ -247,6 +267,8 @@ pub fn show(app: &mut SheetApp, ui: &mut Ui) {
         egui::ScrollArea::vertical().auto_shrink([false, false]).show(ui, |ui| {
             egui::Frame::NONE.inner_margin(egui::Margin { left: 44, right: 32, top: 26, bottom: 32 }).show(ui, |ui| {
                 ui.set_max_width(CONTENT_W);
+                ui.multiply_opacity(0.55+0.45*page_reveal);
+                ui.add_space((1.0-page_reveal)*14.0);
                 ui.label(RichText::new(lang.tr(bs.page.label())).font(theme::ui_font(28.0)).color(t.text));
                 ui.add_space(18.0);
                 match bs.page {
@@ -305,14 +327,19 @@ fn nav_item(ui: &mut Ui, icon: Icon, label: &str, selected: bool, text: Color32,
     let (rect, resp) = ui.allocate_exact_size(vec2(NAV_W, 38.0), Sense::click());
     resp.widget_info(|| egui::WidgetInfo::selected(egui::Role::Button, true, selected, label));
     let p = ui.painter();
-    if selected {
-        p.rect_filled(rect, 0.0, sel);
-        p.rect_filled(Rect::from_min_size(rect.min, vec2(4.0, rect.height())), 0.0, text);
-    } else if resp.hovered() {
-        p.rect_filled(rect, 0.0, sel.gamma_multiply(0.55));
+    let reveal = ui.ctx().data_mut(|d| d.get_temp::<f32>(egui::Id::unique("lunagrid.backstage.nav_reveal")).unwrap_or(1.0));
+    let offset = (1.0-reveal)*24.0;
+    let r = rect.shrink2(vec2(6.0,3.0)).translate(vec2(-offset,0.0));
+    let goal = if selected || resp.hovered() || resp.has_focus() { 1.0 } else { 0.0 };
+    let enabled = ui.ctx().data_mut(|d| d.get_temp::<bool>(egui::Id::unique("lunagrid.motion")).unwrap_or(true));
+    let hover = if enabled && ui.ctx().global_style().animation_time>0.0 {ui.ctx().animate_value_with_time(resp.id.with("backstage_hover"),goal,0.18)} else {goal};
+    if hover>0.0 {
+        p.rect_filled(r, 9.0, sel.gamma_multiply(hover));
+        p.rect_stroke(r,9.0,Stroke::new(1.0,Color32::from_white_alpha((160.0*hover) as u8)),StrokeKind::Inside);
+        if selected { p.rect_filled(Rect::from_min_size(pos2(r.left()+3.0,r.top()+5.0),vec2(3.0,r.height()-10.0)),2.0,Tokens::get(ui.ctx()).accent); }
     }
-    icons::paint(p, Rect::from_center_size(pos2(rect.left() + 30.0, rect.center().y), vec2(17.0, 17.0)), icon, text);
-    p.text(pos2(rect.left() + 50.0, rect.center().y), Align2::LEFT_CENTER, label, theme::ui_font(14.0), text);
+    icons::paint(p, Rect::from_center_size(pos2(rect.left() + 30.0-offset, rect.center().y), vec2(17.0, 17.0)), icon, text);
+    p.text(pos2(rect.left() + 50.0-offset, rect.center().y), Align2::LEFT_CENTER, label, theme::ui_font(14.0), text);
     resp
 }
 

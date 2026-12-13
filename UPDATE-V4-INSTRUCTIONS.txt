@@ -1,0 +1,18 @@
+LunaGrid V4 — visual source update (Windows test preview)
+
+1. Close LunaGrid. Back up your existing V3 development folder.
+2. Extract this update ZIP directly into that same existing project folder (the folder containing Cargo.toml).
+   Allow Windows to replace changed source and asset files. Do not copy the old crates folder over the update.
+   Keep target, target/lunagrid-build, Cargo.lock, .cargo and all unchanged files.
+3. Open PowerShell in your existing LunaGrid development project and run:
+   powershell -NoProfile -ExecutionPolicy Bypass -File .\packaging\lunagrid\Build-Setup.ps1 -OutputDirectory .\target\lunagrid-setup-visual-v4
+4. If the build succeeds, run target\lunagrid-setup-visual-v4\LunaGrid-Setup.exe.
+   This is a new test build, not the existing public beta. Use a fresh output directory if retrying.
+5. Test the AI panel opening/closing and resizing, connection settings animation, new conversation and action cards,
+   the long-message Send control, File > Options and other pages, both languages, light/dark mode,
+   animations on/off, and Windows executable/installer icon. Check the installed legal folder.
+
+The Rust compiler is unavailable in the preparation environment. These are source changes, not a compiled
+installer. No new runtime dependencies; Cargo.toml, Cargo.lock, original MIT/Apache license files and NOTICE
+are unchanged. The V3 license supplement is included in this patch and copied into the new installer.
+The V3 legal review is not an exhaustive audit. Keep the existing public release until this build is tested.

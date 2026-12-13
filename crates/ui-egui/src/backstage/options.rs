@@ -11,6 +11,10 @@ pub(super) fn options(app: &mut SheetApp, ui: &mut Ui) {
     let lang = app.ui.language;
     section(ui, lang, "Options|General");
     general_options(app, ui, lang);
+    let mut animations = app.ui.animations;
+    if ui.checkbox(&mut animations, lang.tr("Animations")).changed() {
+        app.run_or_alert("view.animations", json!({"on": animations}));
+    }
     ui.add_space(6.0);
     let mut formula_bar = app.session.prefs.formula_bar;
     if ui.checkbox(&mut formula_bar, lang.tr("Show formula bar")).changed() {

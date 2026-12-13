@@ -219,17 +219,17 @@ impl Tokens {
     fn palette(dark: bool) -> Tokens {
         Tokens {
             dark,
-            window: pick(dark, rgb(0xEFF3FA), rgb(0x252C38)),
-            ribbon: pick(dark, rgb(0xF8FAFE), rgb(0x2C3442)),
+            window: pick(dark, rgb(0xE5F0FA), rgb(0x253241)),
+            ribbon: pick(dark, rgb(0xF0F7FE), rgb(0x303F50)),
             ribbon_border: pick(dark, Color32::from_rgb(0xE3, 0xE3, 0xE3), Color32::from_rgb(0x40, 0x40, 0x40)),
             text: pick(dark, Color32::from_rgb(0x24, 0x24, 0x24), Color32::from_rgb(0xEE, 0xEE, 0xEE)),
             text_dim: pick(dark, Color32::from_rgb(0x61, 0x61, 0x61), Color32::from_rgb(0xB0, 0xB0, 0xB0)),
             text_disabled: pick(dark, Color32::from_rgb(0xB0, 0xB0, 0xB0), Color32::from_rgb(0x70, 0x70, 0x70)),
-            accent: pick(dark, Color32::from_rgb(0x25, 0x60, 0xC5), Color32::from_rgb(0x78, 0xAE, 0xFF)),
+            accent: pick(dark, Color32::from_rgb(0x27, 0x65, 0xA0), Color32::from_rgb(0x9C, 0xD7, 0xF8)),
             accent_dark: pick(dark, Color32::from_rgb(0x17, 0x43, 0x9B), Color32::from_rgb(0x4D, 0x88, 0xE2)),
-            accent_soft: pick(dark, Color32::from_rgb(0xE1, 0xEC, 0xFF), Color32::from_rgb(0x24, 0x3B, 0x63)),
-            hover: pick(dark, rgb(0xE2ECFC), rgb(0x414F65)),
-            pressed: pick(dark, rgb(0xCEDFF9), rgb(0x4C5C73)),
+            accent_soft: pick(dark, Color32::from_rgb(0xD4, 0xEA, 0xFA), Color32::from_rgb(0x30, 0x4C, 0x62)),
+            hover: pick(dark, rgb(0xDCEEF9), rgb(0x414F65)),
+            pressed: pick(dark, rgb(0xC6E2F4), rgb(0x4C5C73)),
             separator: pick(dark, Color32::from_rgb(0xE0, 0xE0, 0xE0), Color32::from_rgb(0x48, 0x48, 0x48)),
             grid_bg: Color32::WHITE,
             desk: pick(dark, Color32::from_rgb(0xDE, 0xDE, 0xDE), Color32::from_rgb(0x3A, 0x3A, 0x3A)),
@@ -241,16 +241,16 @@ impl Tokens {
             header_sel_bg: pick(dark, Color32::from_rgb(0xE1, 0xE1, 0xE1), Color32::from_rgb(0x45, 0x45, 0x45)),
             header_sel_text: pick(dark, Color32::from_rgb(0x17, 0x43, 0x9B), Color32::from_rgb(0x92, 0xC2, 0xFF)),
             header_all_bg: pick(dark, Color32::from_rgb(0xCB, 0xDF, 0xFF), Color32::from_rgb(0x2C, 0x47, 0x70)),
-            sel_fill: pick(dark, Color32::from_rgba_unmultiplied(0x25, 0x60, 0xC5, 0x1C), Color32::from_rgba_unmultiplied(0x25, 0x60, 0xC5, 0x24)),
-            active_row: pick(dark, Color32::from_rgba_unmultiplied(0x25, 0x60, 0xC5, 0x2C), Color32::from_rgba_unmultiplied(0x92, 0xC2, 0xFF, 0x30)),
-            sel_border: Color32::from_rgb(0x25, 0x60, 0xC5),
+            sel_fill: pick(dark, Color32::from_rgba_unmultiplied(0x27, 0x65, 0xA0, 0x1C), Color32::from_rgba_unmultiplied(0x27, 0x65, 0xA0, 0x24)),
+            active_row: pick(dark, Color32::from_rgba_unmultiplied(0x27, 0x65, 0xA0, 0x2C), Color32::from_rgba_unmultiplied(0x92, 0xC2, 0xFF, 0x30)),
+            sel_border: Color32::from_rgb(0x27, 0x65, 0xA0),
             input_bg: pick(dark, Color32::WHITE, Color32::from_rgb(0x1F, 0x1F, 0x1F)),
             input_border: pick(dark, Color32::from_rgb(0xD1, 0xD1, 0xD1), Color32::from_rgb(0x50, 0x50, 0x50)),
-            tab_bar: pick(dark, Color32::from_rgb(0xF3, 0xF3, 0xF3), Color32::from_rgb(0x29, 0x29, 0x29)),
+            tab_bar: pick(dark, Color32::from_rgb(0xE6, 0xF0, 0xF8), Color32::from_rgb(0x29, 0x29, 0x29)),
             tab_active: pick(dark, Color32::WHITE, Color32::from_rgb(0x3A, 0x3A, 0x3A)),
-            status_bar: pick(dark, Color32::from_rgb(0xF3, 0xF3, 0xF3), Color32::from_rgb(0x29, 0x29, 0x29)),
+            status_bar: pick(dark, Color32::from_rgb(0xE6, 0xF0, 0xF8), Color32::from_rgb(0x29, 0x29, 0x29)),
             cell_text: Color32::BLACK,
-            menu_bg: pick(dark, Color32::WHITE, rgb(0x303A49)),
+            menu_bg: pick(dark, rgb(0xF5FAFF), rgb(0x34495C)),
             shadow: pick(dark, Color32::from_black_alpha(40), Color32::from_black_alpha(90)),
             danger: pick(dark, Color32::from_rgb(0xC4, 0x2B, 0x1C), Color32::from_rgb(0xFF, 0x95, 0x85)),
             error_check_green: pick(dark, Color32::from_rgb(0x1E, 0x8E, 0x3E), Color32::from_rgb(0x4C, 0xC2, 0x6B)),
@@ -352,20 +352,22 @@ pub fn apply(ctx: &egui::Context, dark: bool) {
         v.hyperlink_color = t.accent;
         v.widgets.noninteractive.fg_stroke = Stroke::new(1.0, t.text);
         v.widgets.inactive.fg_stroke = Stroke::new(1.0, t.text);
-        v.widgets.inactive.weak_bg_fill = if dark { rgb(0x374150) } else { rgb(0xF5F8FE) };
+        v.widgets.inactive.weak_bg_fill = if dark { rgb(0x405468) } else { rgb(0xE9F4FC) };
         v.widgets.inactive.bg_fill = v.widgets.inactive.weak_bg_fill;
         v.widgets.hovered.weak_bg_fill = t.hover;
         v.widgets.hovered.bg_fill = t.hover;
         v.widgets.hovered.bg_stroke = Stroke::new(1.0, t.accent);
         v.widgets.active.weak_bg_fill = t.pressed;
         v.widgets.active.bg_fill = t.pressed;
+        v.widgets.active.bg_stroke = Stroke::new(1.0, t.accent);
+        v.widgets.hovered.fg_stroke = Stroke::new(1.0, t.text);
         v.widgets.inactive.bg_stroke = Stroke::new(1.0, t.input_border);
         // Rounded glass-inspired surfaces, without expensive platform-specific blur.
-        v.widgets.noninteractive.corner_radius = egui::CornerRadius::same(6);
-        v.widgets.inactive.corner_radius = egui::CornerRadius::same(6);
-        v.widgets.hovered.corner_radius = egui::CornerRadius::same(7);
-        v.widgets.active.corner_radius = egui::CornerRadius::same(6);
-        v.widgets.open.corner_radius = egui::CornerRadius::same(6);
+        v.widgets.noninteractive.corner_radius = egui::CornerRadius::same(9);
+        v.widgets.inactive.corner_radius = egui::CornerRadius::same(9);
+        v.widgets.hovered.corner_radius = egui::CornerRadius::same(9);
+        v.widgets.active.corner_radius = egui::CornerRadius::same(9);
+        v.widgets.open.corner_radius = egui::CornerRadius::same(9);
         v.window_corner_radius = egui::CornerRadius::same(10);
         v.menu_corner_radius = egui::CornerRadius::same(10);
         v.popup_shadow = egui::epaint::Shadow { offset: [0, 4], blur: 16, spread: 0, color: t.shadow };

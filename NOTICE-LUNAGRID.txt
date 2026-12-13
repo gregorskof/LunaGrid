@@ -24,3 +24,7 @@ NSIS installer tool/runtime notices are separate; see packaging/lunagrid/INSTALL
 Action-enabled preview: original chat/approval interface, bounded workbook command bridge, glass-inspired controls and hover animation. No additional dependencies, assets or fonts introduced.
 
 Chat persistence preview: optional Windows DPAPI credential storage, encrypted local chat history, explicit attachment reading, native Markdown rendering, fixed composer and additional motion. No new Rust dependencies or bundled artwork.
+
+V4 visual update: restored original LunaGrid favicon, ice-blue palette, layered glass controls and panel animations. Original source and asset credits retained. No new runtime dependencies. The V3 supplemental legal notices remain part of the installer.
+
+Final Windows release candidate: explicit legacy favicon executable and shortcut resources, credential-free staging checks, and saved-connection cleanup on uninstall. Existing license and third-party notices preserved.

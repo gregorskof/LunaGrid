@@ -10,13 +10,13 @@ The graphical wizard includes English and Slovenian, destination selection, inst
 
 In LunaGrid, select **File → Options → General → Interface language** or **View → Interface language**. Choose English or Slovenščina. The interface preference is saved; no reinstall is needed. Some untranslated strings/function help remain English. Formula syntax stays canonical English.
 
-AI is opt-in. Keys remain in process memory and must be reentered when restarting. Review the exact data to be shared before sending to a selected provider. System curl.exe is needed for AI requests. API provider costs are separate. Do not share confidential information during preview testing. See `RELEASE-STATUS.md` for outstanding checks.
+AI is opt-in. Keys remain in process memory unless the user chooses Save connection securely (Windows CurrentUser DPAPI). The new uninstaller removes the saved connection but retains chats. In-place upgrades preserve connections. Review the exact data to be shared before sending to a selected provider. System curl.exe is needed for AI requests. API provider costs are separate. Do not share confidential information during preview testing. See `RELEASE-STATUS.md` for outstanding checks.
 
 ## Slovenščina
 
 ZIP vsebuje izvorno kodo in navodila za izdelavo namestitvenega programa, ne pa že prevedene izvršne datoteke. Za uporabo že prevedenega programa Rust ni potreben. Za izdelavo lahko uporabiš ločen zasebni repozitorij na GitHubu, ne produkcijskega. Naloži izvorno kodo vključno s skritimi mapami `.github` in `.cargo`. V zavihku Actions izberi **LunaGrid Windows test installer** in **Run workflow**. Če gradnja uspe, prenesi artefakt **LunaGrid-Windows-x64-test-installer**, razširi ga in zaženi `LunaGrid-Setup.exe`. Namestitveni program ni digitalno podpisan. Pred zagonom preveri izvor in kontrolno vsoto SHA-256.
 
-Grafični čarovnik vsebuje angleščino in slovenščino. Oba jezika programa se namestita skupaj. Jezik v programu spremeniš v **Datoteka → Možnosti → Splošno → Jezik vmesnika** ali **Pogled → Jezik vmesnika**. Ponovna namestitev ni potrebna. Nekatera besedila in pomoč za funkcije ostajajo v angleščini. Pomočnik UI zahteva potrditev pošiljanja podatkov; ključ API ostane v pomnilniku. Pred javno objavo je treba preveriti delovanje in licence odvisnosti.
+Grafični čarovnik vsebuje angleščino in slovenščino. Oba jezika programa se namestita skupaj. Jezik v programu spremeniš v **Datoteka → Možnosti → Splošno → Jezik vmesnika** ali **Pogled → Jezik vmesnika**. Ponovna namestitev ni potrebna. Nekatera besedila in pomoč za funkcije ostajajo v angleščini. Pomočnik UI zahteva potrditev pošiljanja podatkov; ključ API ostane v pomnilniku, razen če uporabnik izbere varno shranjevanje povezave v sistemu Windows. Nova odstranitev programa izbriše shranjeno povezavo, zgodovino klepetov pa ohrani. Pred javno objavo je treba preveriti delovanje in licence odvisnosti.
 
 ## Developer fallback (not an end-user installer)
 
@@ -31,3 +31,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\packaging\lunagrid\Build-S
 ```
 
 A successful run produces `target/lunagrid-setup-actions/LunaGrid-Setup.exe`. Use a new output directory if retrying a failed staging attempt, or remove only that failed setup directory. Do not remove the Cargo cache. The existing installer can upgrade the previous per-user installation. Close all running app windows first. Test on a disposable workbook. The assistant presents a separate review for each proposed action; external API requests still require their own explicit preview and confirmation.
+
+## Final release candidate
+
+Apply the final overlay to the working V4 source directory and follow `FINAL-RELEASE-INSTRUCTIONS.txt`. Retain the Cargo cache and use a fresh installer output directory.

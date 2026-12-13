@@ -1,3 +1,4 @@
+// Modified for LunaGrid by LunaGrid contributors, 2026. Original upstream notices retained; see NOTICE-LUNAGRID.txt.
 //! The build-time nightly identity shared by the build script and its pure regression tests.
 pub fn is_nightly_version(version: &str) -> bool {
     let Some((base, suffix)) = version.split_once("-nightly.") else { return false };
@@ -15,7 +16,7 @@ pub fn is_nightly_version(version: &str) -> bool {
 }
 
 pub fn windows_icon_path(nightly: bool) -> &'static str {
-    if nightly { "../../assets/app-icon/gridcraft-nightly.ico" } else { "../../assets/app-icon/gridcraft.ico" }
+    if nightly { "../../assets/app-icon/gridcraft-nightly.ico" } else { "../../assets/app-icon/LunaGrid.ico" }
 }
 
 #[cfg(test)]
@@ -23,7 +24,7 @@ mod tests {
     use super::*;
     #[test]
     fn windows_resource_uses_the_flavor_specific_icon_without_changing_stable() {
-        assert_eq!(windows_icon_path(false), "../../assets/app-icon/gridcraft.ico");
+        assert_eq!(windows_icon_path(false), "../../assets/app-icon/LunaGrid.ico");
         assert_eq!(windows_icon_path(true), "../../assets/app-icon/gridcraft-nightly.ico");
     }
 

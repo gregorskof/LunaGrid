@@ -65,18 +65,47 @@ fn glass_button(ui: &Ui, rect: Rect, resp: &Response, selected: bool) {
     let motion = ui.ctx().data_mut(|d| d.get_temp::<bool>(egui::Id::unique("lunagrid.motion")).unwrap_or(true))
         && ui.ctx().global_style().animation_time > 0.0;
     let goal = if hovering { 1.0 } else { 0.0 };
-    let glow = if motion { ui.ctx().animate_value_with_time(resp.id.with("glass.hover"), goal, 0.19) } else { goal };
+    let glow = if motion { ui.ctx().animate_value_with_time(resp.id.with("glass.hover"), goal, 0.22) } else { goal };
+    let goal = if pressed { 1.0 } else { 0.0 };
+    let depth = if motion { ui.ctx().animate_value_with_time(resp.id.with("glass.press"), goal, 0.12) } else { goal };
     let mix = |a: u8, b: u8| (f32::from(a) + (f32::from(b)-f32::from(a))*glow).round() as u8;
-    let base = if t.dark { Color32::from_rgb(55,64,78) } else { Color32::from_rgb(246,249,254) };
+    let base = if t.dark { Color32::from_rgb(57,77,96) } else { Color32::from_rgb(224,239,250) };
     let fill = if pressed { t.pressed } else { Color32::from_rgb(mix(base.r(),t.hover.r()),mix(base.g(),t.hover.g()),mix(base.b(),t.hover.b())) };
     let r = rect.shrink(1.0);
-    ui.painter().rect_filled(r, 5.0, fill);
-    ui.painter().rect_stroke(r,5.0,Stroke::new(1.0,if hovering || pressed {t.accent} else {t.separator}),StrokeKind::Inside);
-    if !pressed && r.width()>10.0 && r.height()>8.0 {
-        let highlight = if t.dark { Color32::from_white_alpha(34) } else { Color32::from_white_alpha(220) };
-        ui.painter().line_segment([pos2(r.left()+5.0,r.top()+2.0),pos2(r.right()-5.0,r.top()+2.0)],Stroke::new(1.0,highlight));
-        ui.painter().line_segment([pos2(r.left()+4.0,r.bottom()-1.0),pos2(r.right()-4.0,r.bottom()-1.0)],Stroke::new(1.0,t.shadow));
+    if r.width() <= 4.0 || r.height() <= 4.0 { return; }
+    let radius = (r.height() * 0.42).min(10.0);
+    let p = ui.painter();
+    // Layered translucent highlights and a lower rim simulate curved glass, without blur shaders.
+    let shade = if t.dark { Color32::from_black_alpha(85) } else { Color32::from_rgba_unmultiplied(55,91,123,55) };
+    p.rect_filled(r.translate(vec2(0.0, 1.0-depth)), radius, shade);
+    p.rect_filled(r, radius, fill);
+    let rim = if hovering || selected || resp.has_focus() { t.accent } else if t.dark { Color32::from_rgb(101,128,150) } else { Color32::from_rgb(149,180,205) };
+    p.rect_stroke(r, radius, Stroke::new(1.0,rim), StrokeKind::Inside);
+    if r.width() > 10.0 && r.height() > 9.0 {
+        let reflection = if t.dark { Color32::from_white_alpha(42) } else { Color32::from_white_alpha(205) };
+        let inner = r.shrink(2.0);
+        p.rect_stroke(inner, (radius-2.0).max(1.0), Stroke::new(1.0,reflection), StrokeKind::Inside);
+        let band = Rect::from_min_max(pos2(inner.left()+2.0,inner.top()+1.0),pos2(inner.right()-2.0,inner.top()+inner.height()*0.43));
+        p.rect_filled(band, (radius-3.0).max(1.0), if pressed { Color32::from_white_alpha(18) } else if t.dark {Color32::from_white_alpha(20)} else {Color32::from_white_alpha(118)});
+        p.line_segment([pos2(r.left()+radius,r.bottom()-2.0),pos2(r.right()-radius,r.bottom()-2.0)],Stroke::new(1.0,shade));
     }
+}
+
+/// Text button using the same layered glass treatment as the ribbon. Keep text
+/// legible and wrap within the current panel's available width.
+pub(crate) fn glass_text_button(ui: &mut Ui, label: &str, bold: bool) -> Response {
+    let t = Tokens::get(ui.ctx());
+    let ink = if ui.is_enabled() { t.text } else { t.text_disabled };
+    let font = if bold { theme::ui_bold(13.0) } else { theme::ui_font(13.0) };
+    let max = (ui.available_width()-18.0).max(1.0);
+    let galley = ui.painter().layout(label.to_owned(),font,ink,max);
+    let size = vec2((galley.size().x+18.0).max(36.0),(galley.size().y+10.0).max(26.0));
+    let (rect, response) = ui.allocate_exact_size(size,Sense::click());
+    glass_button(ui,rect,&response,false);
+    ui.painter().galley(rect.center()-galley.size()*0.5,galley,ink);
+    let enabled = ui.is_enabled();
+    response.widget_info(|| egui::WidgetInfo::labeled(egui::Role::Button,enabled,label));
+    response
 }
 
 /// A flat square icon button with hover highlight and tooltip.

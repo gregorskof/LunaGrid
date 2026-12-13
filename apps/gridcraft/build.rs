@@ -31,7 +31,7 @@ fn main() {
             std::process::exit(1);
         }
     };
-    println!("cargo:rerun-if-changed=../../assets/app-icon/gridcraft.ico");
+    println!("cargo:rerun-if-changed=../../assets/app-icon/LunaGrid.ico");
     println!("cargo:rerun-if-changed=../../assets/app-icon/gridcraft-nightly.ico");
     println!("cargo:rerun-if-env-changed=GRIDCRAFT_REQUIRE_WINRES");
     println!("cargo:rerun-if-env-changed=GRIDCRAFT_VERSION");

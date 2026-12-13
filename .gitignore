@@ -14,3 +14,11 @@ plan/
 /.nightly-input
 /craft-i18n
 __pycache__/
+
+# LunaGrid local credentials and chat state must never enter source control.
+*.dpapi
+connection.tmp
+chats.tmp
+.env
+.env.*
+!.env.example

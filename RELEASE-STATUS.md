@@ -42,3 +42,11 @@ The source package now contains a bilingual NSIS graphical setup definition and 
 - Markdown subset: headings, emphasis, inline/fenced code, bullets and separators; not full CommonMark.
 - Added sheet-tab, toast and chat transitions; animation toggle respected. Test at different window sizes.
 - Final dependency audit, Windows compile/runtime and privacy validation remain release blockers.
+
+## V4 visual test update
+
+The application UI and restored icon have changed; dependency versions, data handling, existing commands, credentials and chat storage are unchanged. Windows compilation and visual regression testing remain required. V3 dependency evidence is retained in `legal/v3-dependency-supplement/`; it is not an exhaustive audit. Build-Setup now copies those files into the new installer.
+
+## Final Windows release candidate
+
+The existing V4 application was reported working by the operator. This overlay explicitly embeds the legacy favicon in the Windows executable, window and shortcut, stages only the compiled app, icon and legal documents, and removes the account-local encrypted connection on explicit uninstall. In-place upgrades and chat history are preserved. No dependencies or lock changes. The final overlay is not yet compiled or Windows-tested here; the earlier V3 supplemental audit is retained but not an exhaustive audit. Test clean-account install, update and uninstall before publishing the unsigned setup.

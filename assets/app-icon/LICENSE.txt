@@ -15,3 +15,7 @@ Regenerate the derived files with packaging/icons.sh.
 LunaGrid replacement artwork (2026): original independent crescent-and-grid SVG geometry, LunaGrid contributors, MIT OR Apache-2.0. Original attribution above retained for provenance.
 
 Modified for LunaGrid by LunaGrid contributors, 2026. Original upstream notices retained; see NOTICE-LUNAGRID.txt.
+
+V4 replacement: restored the user-owned legacy LunaGrid four-square favicon from gregorskof/LunaGrid commit fab44de3c81addae57c53c674a19c47c93597f10. Raster derivatives use the same SVG. Distributed with LunaGrid under MIT OR Apache-2.0 at the owner’s direction; upstream notices above retained.
+
+Release icon aliases: LunaGrid.ico and LunaGrid.png are byte-identical copies of the V4 restored favicon derivatives (gridcraft.ico and the 256px hicolor PNG). Same provenance and license as above; no additional artwork.

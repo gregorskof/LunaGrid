@@ -1,0 +1,25 @@
+LunaGrid 0.20.0 — final Windows release candidate
+
+1. Close all LunaGrid windows. Optionally open the previous version first and choose
+   AI Assistant > Connection settings > Delete saved connection. Close all windows.
+   Existing installations made with an older uninstaller may retain account-local credentials.
+   To remove them manually after closing all windows, run in PowerShell:
+     Remove-Item -LiteralPath "$env:LOCALAPPDATA\LunaGrid\assistant\connection.dpapi","$env:LOCALAPPDATA\LunaGrid\assistant\connection.tmp" -Force -ErrorAction SilentlyContinue
+   Do not delete chats.dpapi if you want to keep chat history. Deleting the local copy does not revoke the provider key.
+2. Extract this overlay into the existing, working V4 source root (Cargo.toml is there),
+   replacing files. Keep target/lunagrid-build, Cargo.lock, licenses and legal supplement.
+3. Run from that root:
+     powershell -NoProfile -ExecutionPolicy Bypass -File .\packaging\lunagrid\Build-Setup.ps1 -OutputDirectory .\target\lunagrid-setup-final
+   If this directory already contains a payload, choose a new output directory.
+4. Check the resulting installer and SHA256SUMS.txt. Test using a fresh Windows user
+   account or Windows Sandbox if available; connection fields should be blank on first use.
+   Verify the original four-square icon in Explorer, app window and Start menu shortcut.
+   If a pinned shortcut shows an old cached icon, unpin the old shortcut and pin the new one.
+   Test saving a disposable connection, restarting, upgrading and uninstalling; after explicit
+   uninstall only the saved connection should disappear; chat history should remain.
+   Close LunaGrid before every install/uninstall. A running instance could recreate state.
+5. Publish only LunaGrid-Setup.exe and SHA256SUMS.txt as binary assets of v0.20.0
+   after testing. Commit the matching source (excluding target, private data and caches)
+   before tagging. Keep all original licenses and the supplemental legal bundle.
+   The installer is unsigned. This overlay has not been compiled or run on Windows here.
+   The staging check rejects known private state filenames but is not a general secret scanner.
