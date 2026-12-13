@@ -1,0 +1,13 @@
+api/xml/gl.xml: Copyright (c) 2013-2018 The Khronos Group Inc.
+api/xml/glx.xml: Copyright (c) 2013-2018 The Khronos Group Inc.
+api/xml/wgl.xml: Copyright (c) 2013-2018 The Khronos Group Inc.
+api_angle/scripts/egl.xml: Copyright (c) 2013-2017 The Khronos Group Inc.
+api_angle/scripts/egl_angle_ext.xml: Copyright 2018 The ANGLE Project Authors. All rights reserved.
+api_angle/scripts/gl.xml: Copyright (c) 2013-2018 The Khronos Group Inc.
+api_angle/scripts/gl_angle_ext.xml: Copyright 2018 The ANGLE Project Authors. All rights reserved.
+api_angle/scripts/wgl.xml: Copyright (c) 2013-2018 The Khronos Group Inc.
+api_egl/api/egl.xml: Copyright (c) 2013-2017 The Khronos Group Inc.
+api_webgl/specs/latest/1.0/webgl.idl: // Copyright (c) 2018 The Khronos Group Inc.
+api_webgl/specs/latest/2.0/webgl2.idl: // Copyright (c) 2018 The Khronos Group Inc.
+build.rs: // Copyright 2015 Brendan Zabarauskas and the gl-rs developers
+src/lib.rs: // Copyright 2015 Brendan Zabarauskas and the gl-rs developers

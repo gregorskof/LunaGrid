@@ -1,0 +1,26 @@
+LunaGrid — independent GridCraft fork
+Copyright (c) 2026 LunaGrid contributors
+
+Based on GridCraft, copyright (c) 2026 ArtCraft Team and the GridCraft contributors.
+Original project: https://github.com/storytold/gridcraft
+LunaGrid is independent and is not affiliated with or endorsed by ArtCraft.
+
+New contributions are offered under MIT OR Apache-2.0. Original code remains
+under its existing license terms. See LICENSE-MIT, LICENSE-APACHE, NOTICE and
+ATTRIBUTION.md. The upstream NOTICE is preserved without modification.
+The ArtCraft graphic marks have been removed; the original brand terms are
+retained only as a legal reference. The LunaGrid icon is new original artwork.
+
+Changes: blue interface and app identity; independent icon; Slovenian catalog
+and localized labels; opt-in native AI panel; disabled upstream updater and
+automatic launcher-agent connection; Windows preview build/install tooling.
+This is a source test preview, not a certified public binary release.
+Third-party materials are licensed separately; complete the dependency audit
+and packaging checks before public distribution.
+
+Graphical setup definition and private Windows build workflow added.
+NSIS installer tool/runtime notices are separate; see packaging/lunagrid/INSTALLER-NOTICES.txt.
+
+Action-enabled preview: original chat/approval interface, bounded workbook command bridge, glass-inspired controls and hover animation. No additional dependencies, assets or fonts introduced.
+
+Chat persistence preview: optional Windows DPAPI credential storage, encrypted local chat history, explicit attachment reading, native Markdown rendering, fixed composer and additional motion. No new Rust dependencies or bundled artwork.

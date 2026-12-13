@@ -1,0 +1,7 @@
+cms 0.2.3
+Declared license: Apache-2.0 OR MIT
+Declared authors: RustCrypto Developers
+Distribution elects Apache-2.0 for this dependency. The standard license text is supplied separately; this is not represented as a recovered upstream file.
+The package manifest is included verbatim; no standalone license notice was found in the supplied crate or pinned repository tree.
+Pinned repository: https://github.com/RustCrypto/formats/tree/master/cms
+Revision: 5821a21553509dbd03eae593b0a1fad4e2083d4e

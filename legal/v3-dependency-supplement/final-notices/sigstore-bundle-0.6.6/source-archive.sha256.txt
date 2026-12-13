@@ -1,0 +1,1 @@
+0e7dc53c8a941858d01479622dbb7650aaa2ee0ca1fb58fb6cdddbfc3064abbb  sigstore-bundle-0.6.6.crate

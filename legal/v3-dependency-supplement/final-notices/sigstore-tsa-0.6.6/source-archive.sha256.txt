@@ -1,0 +1,1 @@
+0bc86c8abc1ece6832236e7e34e9baebb5d4d40490c0332b814a0d8624ca7255  sigstore-tsa-0.6.6.crate

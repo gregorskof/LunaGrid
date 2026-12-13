@@ -1,0 +1,1 @@
+a6b0d2550f05c096400066e858db13d91f9de3b750a7541fb1291c1dc80ca290  sigstore-trust-root-0.6.6.crate

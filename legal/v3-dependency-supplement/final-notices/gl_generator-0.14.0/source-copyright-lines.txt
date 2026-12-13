@@ -1,0 +1,9 @@
+generators/debug_struct_gen.rs: // Copyright 2015 Brendan Zabarauskas and the gl-rs developers
+generators/global_gen.rs: // Copyright 2015 Brendan Zabarauskas and the gl-rs developers
+generators/mod.rs: // Copyright 2015 Brendan Zabarauskas and the gl-rs developers
+generators/static_gen.rs: // Copyright 2015 Brendan Zabarauskas and the gl-rs developers
+generators/static_struct_gen.rs: // Copyright 2015 Brendan Zabarauskas and the gl-rs developers
+generators/struct_gen.rs: // Copyright 2015 Brendan Zabarauskas and the gl-rs developers
+lib.rs: // Copyright 2015 Brendan Zabarauskas and the gl-rs developers
+registry/mod.rs: // Copyright 2015-2016 Brendan Zabarauskas and the gl-rs developers
+registry/parse.rs: // Copyright 2015 Brendan Zabarauskas and the gl-rs developers

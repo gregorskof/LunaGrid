@@ -1,0 +1,1 @@
+7704da0760734344ce8753f15b21e97c6be85dc5a8f2c3a963fbd042b3380d23  fmt-derive-proc-0.1.2.crate

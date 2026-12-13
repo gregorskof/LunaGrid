@@ -1,0 +1,1 @@
+f8d870c9bcfdf83396ac2bd2d6a23c5d09ec02cc9fda50fa1cbb3dd71a9bee53  sigstore-types-0.6.6.crate

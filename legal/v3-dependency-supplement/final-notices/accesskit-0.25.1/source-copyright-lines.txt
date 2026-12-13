@@ -1,0 +1,4 @@
+src/geometry.rs: // Copyright 2023 The AccessKit Authors. All rights reserved.
+src/geometry.rs: // Copyright 2018 The kurbo Authors.
+src/lib.rs: // Copyright 2021 The AccessKit Authors. All rights reserved.
+src/lib.rs: // Copyright 2018 The Chromium Authors. All rights reserved.

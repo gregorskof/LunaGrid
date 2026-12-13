@@ -1,0 +1,2 @@
+117725a109d387c937a1533ce01b450cbde6b88abceea8473c4d7a85853cda3c  colored-2.2.0.crate
+04744f49eae99ab78e0d5c0b603ab218f515ea8cfe5a456d7629ad883a3b6e7d  option-ext-0.2.0.crate

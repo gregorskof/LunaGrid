@@ -1,0 +1,46 @@
+CHANGELOG.md: SPDX-FileCopyrightText: 2018 - 2023 Luna Borowska <luna@borowska.pw>
+CHANGELOG.md: SPDX-FileCopyrightText: 2021 Alex Sayers <alex@asayers.com>
+CHANGELOG.md: SPDX-License-Identifier: MIT OR Apache-2.0
+Cargo.toml.orig: # SPDX-FileCopyrightText: 2017 - 2026 Luna Borowska <luna@borowska.pw>
+Cargo.toml.orig: # SPDX-FileCopyrightText: 2021 Alex Sayers <alex@asayers.com>
+Cargo.toml.orig: # SPDX-License-Identifier: MIT OR Apache-2.0
+README.md: SPDX-FileCopyrightText: 2017 - 2023 Luna Borowska <luna@borowska.pw>
+README.md: SPDX-License-Identifier: MIT OR Apache-2.0
+src/arbitrary.rs: // SPDX-FileCopyrightText: 2021 - 2023 Luna Borowska <luna@borowska.pw>
+src/arbitrary.rs: // SPDX-FileCopyrightText: 2021 Bruno Corrêa Zimmermann <brunoczim@gmail.com>
+src/arbitrary.rs: // SPDX-License-Identifier: MIT OR Apache-2.0
+src/bytemuck.rs: // SPDX-FileCopyrightText: 2024 +merlan #flirora <uruwi@protonmail.com>
+src/bytemuck.rs: // SPDX-License-Identifier: MIT OR Apache-2.0
+src/enum_map_impls.rs: // SPDX-FileCopyrightText: 2017 - 2023 Luna Borowska <luna@borowska.pw>
+src/enum_map_impls.rs: // SPDX-FileCopyrightText: 2021 Bruno Corrêa Zimmermann <brunoczim@gmail.com>
+src/enum_map_impls.rs: // SPDX-FileCopyrightText: 2021 micycle
+src/enum_map_impls.rs: // SPDX-FileCopyrightText: 2023 Nicolas Carranza <nicarran@yandex.com>
+src/enum_map_impls.rs: // SPDX-License-Identifier: MIT OR Apache-2.0
+src/internal.rs: // SPDX-FileCopyrightText: 2017 - 2023 Luna Borowska <luna@borowska.pw>
+src/internal.rs: // SPDX-FileCopyrightText: 2021 Bruno Corrêa Zimmermann <brunoczim@gmail.com>
+src/internal.rs: // SPDX-FileCopyrightText: 2022 philipp <descpl@yahoo.de>
+src/internal.rs: // SPDX-License-Identifier: MIT OR Apache-2.0
+src/iter.rs: // SPDX-FileCopyrightText: 2017 - 2023 Luna Borowska <luna@borowska.pw>
+src/iter.rs: // SPDX-FileCopyrightText: 2020 Amanieu d'Antras <amanieu@gmail.com>
+src/iter.rs: // SPDX-FileCopyrightText: 2021 Bruno Corrêa Zimmermann <brunoczim@gmail.com>
+src/iter.rs: // SPDX-License-Identifier: MIT OR Apache-2.0
+src/lib.rs: // SPDX-FileCopyrightText: 2017 - 2023 Luna Borowska <luna@borowska.pw>
+src/lib.rs: // SPDX-FileCopyrightText: 2019 Riey <creeper844@gmail.com>
+src/lib.rs: // SPDX-FileCopyrightText: 2021 Alex Sayers <alex@asayers.com>
+src/lib.rs: // SPDX-FileCopyrightText: 2021 Bruno Corrêa Zimmermann <brunoczim@gmail.com>
+src/lib.rs: // SPDX-FileCopyrightText: 2022 Cass Fridkin <cass@cloudflare.com>
+src/lib.rs: // SPDX-FileCopyrightText: 2022 Mateusz Kowalczyk <fuuzetsu@fuuzetsu.co.uk>
+src/lib.rs: // SPDX-License-Identifier: MIT OR Apache-2.0
+src/serde.rs: // SPDX-FileCopyrightText: 2017 - 2023 Luna Borowska <luna@borowska.pw>
+src/serde.rs: // SPDX-FileCopyrightText: 2021 Bruno Corrêa Zimmermann <brunoczim@gmail.com>
+src/serde.rs: // SPDX-License-Identifier: MIT OR Apache-2.0
+tests/serde.rs: // SPDX-FileCopyrightText: 2017 - 2022 Kamila Borowska <kamila@borowska.pw>
+tests/serde.rs: // SPDX-FileCopyrightText: 2022 Cass Fridkin <cass@cloudflare.com>
+tests/serde.rs: // SPDX-License-Identifier: MIT OR Apache-2.0
+tests/test.rs: // SPDX-FileCopyrightText: 2018 - 2023 Luna Borowska <luna@borowska.pw>
+tests/test.rs: // SPDX-FileCopyrightText: 2019 Riey <creeper844@gmail.com>
+tests/test.rs: // SPDX-FileCopyrightText: 2020 Amanieu d'Antras <amanieu@gmail.com>
+tests/test.rs: // SPDX-FileCopyrightText: 2021 Bruno Corrêa Zimmermann <brunoczim@gmail.com>
+tests/test.rs: // SPDX-FileCopyrightText: 2021 micycle
+tests/test.rs: // SPDX-FileCopyrightText: 2022 Cass Fridkin <cass@cloudflare.com>
+tests/test.rs: // SPDX-License-Identifier: MIT OR Apache-2.0

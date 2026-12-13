@@ -1,0 +1,1730 @@
+gridcraft v0.20.0 (<LunaGrid-source>\apps\gridcraft)
+arboard v3.7.0
+clipboard-win v5.4.1
+error-code v3.4.0
+image v0.25.10
+bytemuck v1.25.2
+bytemuck_derive v1.12.1 (proc-macro)
+proc-macro2 v1.0.107
+unicode-ident v1.0.26
+quote v1.0.47
+proc-macro2 v1.0.107 (*)
+syn v3.0.6
+proc-macro2 v1.0.107 (*)
+quote v1.0.47 (*)
+unicode-ident v1.0.26
+byteorder-lite v0.1.0
+moxcms v0.8.1
+num-traits v0.2.19
+libm v0.2.16
+autocfg v1.5.1
+pxfm v0.1.30
+num-traits v0.2.19 (*)
+png v0.18.1
+bitflags v2.13.2
+crc32fast v1.5.2
+cfg-if v1.0.5
+fdeflate v0.3.7
+simd-adler32 v0.3.10
+flate2 v1.1.10
+crc32fast v1.5.2 (*)
+miniz_oxide v0.9.1
+adler2 v2.0.1
+simd-adler32 v0.3.10
+zlib-rs v0.6.8
+miniz_oxide v0.8.9
+adler2 v2.0.1
+simd-adler32 v0.3.10
+zune-core v0.5.3
+zune-jpeg v0.5.15
+zune-core v0.5.3
+log v0.4.34
+windows-sys v0.61.2
+windows-link v0.2.1
+chrono v0.4.45
+num-traits v0.2.19 (*)
+windows-link v0.2.1
+craft-automation v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+base64 v0.23.1
+craft-behavior v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+accesskit v0.25.1
+uuid v1.27.0
+bitflags v2.13.2
+craft-host v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+bitflags v2.13.2
+craft-i18n v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+chrono v0.4.45 (*)
+fixed_decimal v0.7.3
+displaydoc v0.2.7 (proc-macro)
+proc-macro2 v1.0.107 (*)
+quote v1.0.47 (*)
+syn v3.0.6 (*)
+smallvec v1.16.2
+serde v1.0.229
+serde_core v1.0.229
+serde_derive v1.0.229 (proc-macro)
+proc-macro2 v1.0.107 (*)
+quote v1.0.47 (*)
+syn v3.0.6 (*)
+writeable v0.6.4
+either v1.19.0
+icu_calendar v2.3.0
+calendrical_calculations v0.2.4
+core_maths v0.1.1
+libm v0.2.16
+displaydoc v0.2.7 (proc-macro) (*)
+displaydoc v0.2.7 (proc-macro) (*)
+icu_locale_core v2.3.0
+displaydoc v0.2.7 (proc-macro) (*)
+litemap v0.8.3
+serde_core v1.0.229
+serde v1.0.229 (*)
+tinystr v0.8.4
+displaydoc v0.2.7 (proc-macro) (*)
+serde_core v1.0.229
+zerovec v0.11.9
+serde v1.0.229 (*)
+yoke v0.8.4
+stable_deref_trait v1.2.1
+yoke-derive v0.8.4 (proc-macro)
+proc-macro2 v1.0.107 (*)
+quote v1.0.47 (*)
+syn v3.0.6 (*)
+synstructure v0.14.0
+proc-macro2 v1.0.107 (*)
+quote v1.0.47 (*)
+syn v3.0.6 (*)
+zerofrom v0.1.8
+zerofrom-derive v0.1.8 (proc-macro)
+proc-macro2 v1.0.107 (*)
+quote v1.0.47 (*)
+syn v3.0.6 (*)
+synstructure v0.14.0 (*)
+zerofrom v0.1.8 (*)
+zerovec-derive v0.11.7 (proc-macro)
+proc-macro2 v1.0.107 (*)
+quote v1.0.47 (*)
+syn v3.0.6 (*)
+writeable v0.6.4 (*)
+zerovec v0.11.9 (*)
+icu_provider v2.3.1
+displaydoc v0.2.7 (proc-macro) (*)
+icu_locale_core v2.3.0 (*)
+postcard v1.1.3
+cobs v0.3.0
+thiserror v2.0.21
+thiserror-impl v2.0.21 (proc-macro)
+proc-macro2 v1.0.107 (*)
+quote v1.0.47 (*)
+syn v3.0.6 (*)
+serde v1.0.229 (*)
+serde v1.0.229 (*)
+stable_deref_trait v1.2.1
+writeable v0.6.4 (*)
+yoke v0.8.4 (*)
+zerofrom v0.1.8 (*)
+zerotrie v0.2.5
+displaydoc v0.2.7 (proc-macro) (*)
+litemap v0.8.3 (*)
+serde_core v1.0.229
+yoke v0.8.4 (*)
+zerofrom v0.1.8 (*)
+zerovec v0.11.9 (*)
+zerovec v0.11.9 (*)
+serde v1.0.229 (*)
+tinystr v0.8.4 (*)
+zerovec v0.11.9 (*)
+icu_collator v2.3.1
+icu_collections v2.3.0
+displaydoc v0.2.7 (proc-macro) (*)
+potential_utf v0.1.6
+serde_core v1.0.229
+writeable v0.6.4 (*)
+zerovec v0.11.9 (*)
+serde v1.0.229 (*)
+utf8_iter v1.0.4
+yoke v0.8.4 (*)
+zerofrom v0.1.8 (*)
+zerovec v0.11.9 (*)
+icu_locale_core v2.3.0 (*)
+icu_normalizer v2.3.0
+icu_collections v2.3.0 (*)
+icu_normalizer_data v2.3.0
+icu_provider v2.3.1 (*)
+serde v1.0.229 (*)
+smallvec v1.16.2 (*)
+utf16_iter v1.0.5
+utf8_iter v1.0.4
+write16 v1.0.0
+zerovec v0.11.9 (*)
+icu_properties v2.3.0
+displaydoc v0.2.7 (proc-macro) (*)
+icu_collections v2.3.0 (*)
+icu_locale_core v2.3.0 (*)
+icu_properties_data v2.3.0
+icu_provider v2.3.1 (*)
+serde v1.0.229 (*)
+zerotrie v0.2.5 (*)
+zerovec v0.11.9 (*)
+icu_provider v2.3.1 (*)
+serde v1.0.229 (*)
+smallvec v1.16.2 (*)
+utf16_iter v1.0.5
+utf8_iter v1.0.4
+zerovec v0.11.9 (*)
+icu_datetime v2.3.0
+displaydoc v0.2.7 (proc-macro) (*)
+fixed_decimal v0.7.3 (*)
+icu_calendar v2.3.0 (*)
+icu_decimal v2.3.0
+displaydoc v0.2.7 (proc-macro) (*)
+fixed_decimal v0.7.3 (*)
+icu_locale_core v2.3.0 (*)
+icu_provider v2.3.1 (*)
+serde v1.0.229 (*)
+writeable v0.6.4 (*)
+zerovec v0.11.9 (*)
+icu_locale_core v2.3.0 (*)
+icu_pattern v0.5.1
+displaydoc v0.2.7 (proc-macro) (*)
+either v1.19.0
+serde v1.0.229 (*)
+writeable v0.6.4 (*)
+zerovec v0.11.9 (*)
+icu_plurals v2.3.0
+displaydoc v0.2.7 (proc-macro) (*)
+fixed_decimal v0.7.3 (*)
+icu_provider v2.3.1 (*)
+serde v1.0.229 (*)
+zerovec v0.11.9 (*)
+icu_provider v2.3.1 (*)
+icu_time v2.3.0
+calendrical_calculations v0.2.4 (*)
+displaydoc v0.2.7 (proc-macro) (*)
+icu_calendar v2.3.0 (*)
+icu_locale_core v2.3.0 (*)
+icu_provider v2.3.1 (*)
+serde v1.0.229 (*)
+zerotrie v0.2.5 (*)
+zerovec v0.11.9 (*)
+potential_utf v0.1.6 (*)
+serde v1.0.229 (*)
+tinystr v0.8.4 (*)
+writeable v0.6.4 (*)
+zerotrie v0.2.5 (*)
+zerovec v0.11.9 (*)
+icu_decimal v2.3.0 (*)
+icu_locale_core v2.3.0 (*)
+icu_locale_fallback v2.3.0
+icu_locale_core v2.3.0 (*)
+icu_locale_fallback_data v2.3.0
+icu_provider v2.3.1 (*)
+potential_utf v0.1.6 (*)
+tinystr v0.8.4 (*)
+zerovec v0.11.9 (*)
+icu_normalizer v2.3.0 (*)
+icu_plurals v2.3.0 (*)
+icu_properties v2.3.0 (*)
+icu_provider v2.3.1 (*)
+icu_provider_adapters v2.3.0
+icu_locale_fallback v2.3.0 (*)
+icu_provider v2.3.1 (*)
+icu_provider_blob v2.3.0
+icu_provider v2.3.1 (*)
+postcard v1.1.3 (*)
+serde v1.0.229 (*)
+writeable v0.6.4 (*)
+zerotrie v0.2.5 (*)
+zerovec v0.11.9 (*)
+icu_time v2.3.0 (*)
+log v0.4.34
+sys-locale v0.3.2
+unicode-bidi v0.3.18
+windows-registry v0.6.1
+windows-link v0.2.1
+windows-result v0.4.1
+windows-link v0.2.1
+windows-strings v0.5.1
+windows-link v0.2.1
+writeable v0.6.4 (*)
+egui v0.37.0 (https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908)
+accesskit v0.25.1 (*)
+ahash v0.8.12
+cfg-if v1.0.5
+once_cell v1.21.4
+zerocopy v0.8.61
+zerocopy-derive v0.8.61 (proc-macro)
+proc-macro2 v1.0.107 (*)
+quote v1.0.47 (*)
+syn v2.0.119
+proc-macro2 v1.0.107 (*)
+quote v1.0.47 (*)
+unicode-ident v1.0.26
+version_check v0.9.5
+bitflags v2.13.2
+emath v0.37.0 (https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908)
+bytemuck v1.25.2 (*)
+epaint v0.37.0 (https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908)
+ahash v0.8.12 (*)
+bytemuck v1.25.2 (*)
+ecolor v0.37.0 (https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908)
+bytemuck v1.25.2 (*)
+emath v0.37.0 (https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908) (*)
+emath v0.37.0 (https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908) (*)
+epaint_default_fonts v0.37.0 (https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908)
+font-types v0.12.6
+bytemuck v1.25.2 (*)
+harfrust v0.12.0
+bitflags v2.13.2
+bytemuck v1.25.2 (*)
+read-fonts v0.41.0
+bytemuck v1.25.2 (*)
+font-types v0.12.6 (*)
+once_cell v1.21.4
+smallvec v1.16.2 (*)
+log v0.4.34
+nohash-hasher v0.2.0
+parking_lot v0.12.5
+lock_api v0.4.14
+scopeguard v1.2.0
+parking_lot_core v0.9.12
+cfg-if v1.0.5
+smallvec v1.16.2 (*)
+windows-link v0.2.1
+profiling v1.0.18
+self_cell v1.3.0
+skrifa v0.44.0
+bytemuck v1.25.2 (*)
+read-fonts v0.41.0 (*)
+smallvec v1.16.2 (*)
+unicode-bidi v0.3.18
+unicode-general-category v1.1.0
+unicode-properties v0.1.4
+unicode-segmentation v1.13.3
+vello_cpu v0.2.0
+bytemuck v1.25.2 (*)
+hashbrown v0.17.1
+foldhash v0.2.0
+vello_common v0.2.0
+bytemuck v1.25.2 (*)
+fearless_simd v0.4.1
+guillotiere v0.7.0
+euclid v0.22.14
+num-traits v0.2.19 (*)
+log v0.4.34
+peniko v0.6.1
+bytemuck v1.25.2 (*)
+color v0.3.3
+bytemuck v1.25.2 (*)
+kurbo v0.13.1
+arrayvec v0.7.8
+serde v1.0.229 (*)
+polycool v0.4.0
+arrayvec v0.7.8 (*)
+serde v1.0.229 (*)
+smallvec v1.16.2 (*)
+linebender_resource_handle v0.1.1
+smallvec v1.16.2 (*)
+smallvec v1.16.2 (*)
+thiserror v2.0.21 (*)
+itertools v0.15.0
+either v1.19.0
+log v0.4.34
+nohash-hasher v0.2.0
+profiling v1.0.18
+smallvec v1.16.2 (*)
+unicode-segmentation v1.13.3
+serde v1.0.229 (*)
+toml v1.1.6+spec-1.1.0
+serde_core v1.0.229
+serde_spanned v1.1.1
+serde_core v1.0.229
+toml_datetime v1.1.1+spec-1.1.0
+serde_core v1.0.229
+toml_parser v1.1.3+spec-1.1.0
+winnow v1.0.4
+winnow v1.0.4
+web-time v1.1.0
+craft-keymap v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+craft-host v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-i18n v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-tracked v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+craft-ui-macros v0.1.0 (proc-macro) (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+proc-macro-crate v3.5.0
+toml_edit v0.25.15+spec-1.1.0
+indexmap v2.14.2
+equivalent v1.0.2
+hashbrown v0.17.1
+toml_datetime v1.1.1+spec-1.1.0
+serde_core v1.0.229
+toml_parser v1.1.3+spec-1.1.0
+winnow v1.0.4
+winnow v1.0.4
+proc-macro2 v1.0.107 (*)
+quote v1.0.47 (*)
+syn v2.0.119 (*)
+craft-xml v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+quick-xml v0.41.0
+memchr v2.8.3
+serde v1.0.229 (*)
+thiserror v2.0.21 (*)
+egui v0.37.0 (https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908) (*)
+serde v1.0.229 (*)
+serde_json v1.0.154
+itoa v1.0.18
+memchr v2.8.3
+serde_core v1.0.229
+zmij v1.0.23
+craft-theme v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+bitflags v2.13.2
+craft-tracked v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+craft-ui-macros v0.1.0 (proc-macro) (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+ecolor v0.37.0 (https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908) (*)
+log v0.4.34
+serde v1.0.229 (*)
+serde_json v1.0.154 (*)
+smallvec v1.16.2 (*)
+craft-tracked v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+craft-ui-macros v0.1.0 (proc-macro) (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+emath v0.37.0 (https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908) (*)
+kurbo v0.13.1 (*)
+serde v1.0.229 (*)
+smallvec v1.16.2 (*)
+craft-control v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+craft-ai-agents v0.1.0 (https://github.com/storytold/craft-ai-integrations?rev=d94a3593adcff504eaaad9e5aee4c84fd2f07a72#d94a3593)
+dirs v7.0.0
+dirs-sys v0.5.0
+option-ext v0.2.0
+windows-sys v0.61.2 (*)
+serde v1.0.229 (*)
+serde_json v1.0.154 (*)
+craft-atomic v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+craft-flags v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+craft-atomic v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+dirs v7.0.0 (*)
+toml_edit v0.25.15+spec-1.1.0
+indexmap v2.14.2
+equivalent v1.0.2
+hashbrown v0.17.1 (*)
+serde_core v1.0.229
+serde_spanned v1.1.1 (*)
+toml_datetime v1.1.1+spec-1.1.0 (*)
+toml_parser v1.1.3+spec-1.1.0 (*)
+toml_writer v1.1.2+spec-1.1.0
+winnow v1.0.4
+dirs v7.0.0 (*)
+getrandom v0.3.4
+cfg-if v1.0.5
+log v0.4.34
+serde v1.0.229 (*)
+serde_json v1.0.154 (*)
+craft-host v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-keymap v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-platform v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+craft-atomic v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+craft-docpath v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+serde v1.0.229 (*)
+craft-host v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-i18n v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-theme v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+log v0.4.34
+serde v1.0.229 (*)
+serde_json v1.0.154 (*)
+web-time v1.1.0
+windows v0.62.2
+windows-collections v0.3.2
+windows-core v0.62.2
+windows-implement v0.60.2 (proc-macro)
+proc-macro2 v1.0.107 (*)
+quote v1.0.47 (*)
+syn v2.0.119 (*)
+windows-interface v0.59.3 (proc-macro)
+proc-macro2 v1.0.107 (*)
+quote v1.0.47 (*)
+syn v2.0.119 (*)
+windows-link v0.2.1
+windows-result v0.4.1 (*)
+windows-strings v0.5.1 (*)
+windows-core v0.62.2 (*)
+windows-future v0.3.2
+windows-core v0.62.2 (*)
+windows-link v0.2.1
+windows-threading v0.2.1
+windows-link v0.2.1
+windows-numerics v0.3.1
+windows-core v0.62.2 (*)
+windows-link v0.2.1
+craft-theme v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-ui v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+craft-cloud-ui v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+egui v0.37.0 (https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908) (*)
+craft-ui-canvas v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+craft-behavior v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-i18n v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-keymap v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-theme v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-ui-macros v0.1.0 (proc-macro) (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-ui-panels v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+craft-behavior v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-host v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-i18n v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-keymap v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-quit v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+craft-theme v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-ui-macros v0.1.0 (proc-macro) (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-ui-widgets v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+craft-behavior v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-host v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-i18n v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-keymap v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-svg v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+craft-xml v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+flate2 v1.1.10 (*)
+kurbo v0.13.1 (*)
+quick-xml v0.41.0 (*)
+resvg v0.48.1
+bytemuck v1.25.2 (*)
+log v0.4.34
+pico-args v0.5.0
+rgb v0.8.53
+bytemuck v1.25.2 (*)
+svgtypes v0.16.2
+kurbo v0.13.1 (*)
+siphasher v1.0.4
+tiny-skia v0.12.0
+arrayref v0.3.9
+arrayvec v0.7.8 (*)
+bytemuck v1.25.2 (*)
+cfg-if v1.0.5
+log v0.4.34
+png v0.18.1 (*)
+tiny-skia-path v0.12.0
+arrayref v0.3.9
+bytemuck v1.25.2 (*)
+strict-num v0.1.1
+float-cmp v0.9.0
+usvg v0.48.1
+data-url v0.3.2
+imagesize v0.15.0
+kurbo v0.13.1 (*)
+log v0.4.34
+pico-args v0.5.0
+roxmltree v0.21.2
+memchr v2.8.3
+simplecss v0.2.2
+log v0.4.34
+siphasher v1.0.4
+strict-num v0.1.1 (*)
+svgtypes v0.16.2 (*)
+tiny-skia-path v0.12.0 (*)
+roxmltree v0.21.2 (*)
+thiserror v2.0.21 (*)
+usvg v0.48.1 (*)
+vectorcraft-geom v0.18.0 (https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b87)
+kurbo v0.13.1 (*)
+serde v1.0.229 (*)
+thiserror v2.0.21 (*)
+vectorcraft-pathops v0.18.0 (https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b87)
+kurbo v0.13.1 (*)
+linesweeper v0.5.0
+arrayvec v0.7.8 (*)
+kurbo v0.13.1 (*)
+polycool v0.4.0 (*)
+rustc-hash v2.1.3
+smallvec v1.16.2 (*)
+thiserror v2.0.21 (*)
+vectorcraft-geom v0.18.0 (https://github.com/storytold/vectorcraft.git?rev=6b3a6b8788ebcb420d69449199cbdf323888d27e#6b3a6b87) (*)
+craft-theme v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-ui-contract v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+accesskit v0.25.1 (*)
+craft-behavior v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-codepage v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+craft-font-catalog v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+harfrust v0.13.3
+bitflags v2.13.2
+bytemuck v1.25.2 (*)
+once_cell v1.21.4
+read-fonts v0.43.3
+bytemuck v1.25.2 (*)
+font-types v0.12.6 (*)
+once_cell v1.21.4
+smallvec v1.16.2 (*)
+kurbo v0.13.1 (*)
+skrifa v0.47.0
+bytemuck v1.25.2 (*)
+read-fonts v0.44.0
+bytemuck v1.25.2 (*)
+font-types v0.12.6 (*)
+once_cell v1.21.4
+thiserror v2.0.21 (*)
+unicode-bidi v0.3.18
+unicode-segmentation v1.13.3
+windows-registry v0.6.1 (*)
+craft-fonts-build v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+craft-host v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-i18n v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-keymap v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-platform v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-quit v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+craft-settings v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+craft-atomic v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+craft-host v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+dirs v7.0.0 (*)
+log v0.4.34
+serde v1.0.229 (*)
+serde_json v1.0.154 (*)
+toml v1.1.6+spec-1.1.0 (*)
+toml_edit v0.25.15+spec-1.1.0 (*)
+web-time v1.1.0
+craft-svg v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-theme v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-tracked v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+craft-ui-macros v0.1.0 (proc-macro) (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-window v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+craft-atomic v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+craft-behavior v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-host v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-settings v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-win32 v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+winsafe v0.0.29
+egui v0.37.0 (https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908) (*)
+raw-window-handle v0.6.2
+serde v1.0.229 (*)
+serde_json v1.0.154 (*)
+winsafe v0.0.29
+egui v0.37.0 (https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908) (*)
+flate2 v1.1.10 (*)
+inventory v0.3.25
+log v0.4.34
+scoped-tls v1.0.1
+serde v1.0.229 (*)
+serde_json v1.0.154 (*)
+siphasher v1.0.4
+skrifa v0.44.0 (*)
+smallvec v1.16.2 (*)
+toml v1.1.6+spec-1.1.0 (*)
+typeid v1.0.3
+web-time v1.1.0
+epaint_default_fonts v0.37.0 (https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908)
+flate2 v1.1.10
+crc32fast v1.5.2
+cfg-if v1.0.5
+miniz_oxide v0.9.1
+adler2 v2.0.1
+simd-adler32 v0.3.10
+toml v1.1.6+spec-1.1.0
+serde_core v1.0.229
+serde_spanned v1.1.1
+serde_core v1.0.229
+toml_datetime v1.1.1+spec-1.1.0 (*)
+toml_parser v1.1.3+spec-1.1.0 (*)
+toml_writer v1.1.2+spec-1.1.0
+winnow v1.0.4
+craft-ui-macros v0.1.0 (proc-macro) (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+egui v0.37.0 (https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908) (*)
+log v0.4.34
+serde v1.0.229 (*)
+smallvec v1.16.2 (*)
+egui v0.37.0 (https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908) (*)
+serde v1.0.229 (*)
+serde_json v1.0.154 (*)
+egui v0.37.0 (https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908) (*)
+serde v1.0.229 (*)
+serde_json v1.0.154 (*)
+craft-ui-contract v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-ui-panels v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-ui-patterns v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+craft-behavior v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-host v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-i18n v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-keymap v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-pdf v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+serde v1.0.229 (*)
+craft-theme v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-ui-macros v0.1.0 (proc-macro) (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-ui-panels v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+egui v0.37.0 (https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908) (*)
+serde v1.0.229 (*)
+serde_json v1.0.154 (*)
+toml v1.1.6+spec-1.1.0 (*)
+toml_edit v0.25.15+spec-1.1.0 (*)
+zeroize v1.9.1
+zeroize_derive v1.5.0 (proc-macro)
+proc-macro2 v1.0.107 (*)
+quote v1.0.47 (*)
+syn v2.0.119 (*)
+craft-ui-shell v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+craft-behavior v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-host v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-i18n v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-platform v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-svg v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-theme v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-ui-macros v0.1.0 (proc-macro) (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-ui-panels v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-window v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+egui v0.37.0 (https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908) (*)
+raw-window-handle v0.6.2
+serde v1.0.229 (*)
+web-time v1.1.0
+craft-ui-widgets v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+egui v0.37.0 (https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908) (*)
+getrandom v0.3.4 (*)
+hmac v0.12.1
+digest v0.10.7
+block-buffer v0.10.4
+generic-array v0.14.7
+typenum v1.20.1
+version_check v0.9.5
+crypto-common v0.1.7
+generic-array v0.14.7 (*)
+typenum v1.20.1
+subtle v2.6.1
+log v0.4.34
+png v0.17.16
+bitflags v1.3.2
+crc32fast v1.5.2 (*)
+fdeflate v0.3.7 (*)
+flate2 v1.1.10 (*)
+miniz_oxide v0.8.9 (*)
+serde v1.0.229 (*)
+serde_json v1.0.154 (*)
+sha2 v0.10.9
+cfg-if v1.0.5
+cpufeatures v0.2.17
+digest v0.10.7 (*)
+thiserror v2.0.21 (*)
+web-time v1.1.0
+craft-control v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-nightly v0.1.0 (https://github.com/storytold/craft-libs?rev=1f6c3a21f85ed96f8fd4ddd5a959d4e1edbedb24#1f6c3a21)
+winsafe v0.0.29
+craft-print v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+craft-behavior v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-host v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-theme v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-ui v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-winprint-gdi v0.1.0 (https://github.com/storytold/winprint.rs?rev=64e7afd4d1483512385012c340ecaaaf0f3beb7f#64e7afd4)
+windows-sys v0.61.2 (*)
+egui v0.37.0 (https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908) (*)
+log v0.4.34
+miniz_oxide v0.9.1 (*)
+roxmltree v0.21.2 (*)
+serde v1.0.229 (*)
+serde_json v1.0.154 (*)
+tempfile v3.27.0
+fastrand v2.5.0
+getrandom v0.4.3
+cfg-if v1.0.5
+once_cell v1.21.4
+windows-sys v0.61.2 (*)
+winprint v0.2.1 (https://github.com/storytold/winprint.rs?rev=8ae097ef941b432b0e7671b1ec3a506800e65e57#8ae097ef)
+fmt-derive v0.1.2
+fmt-derive-proc v0.1.2 (proc-macro)
+proc-macro-crate v3.5.0 (*)
+proc-macro-error v1.0.4
+proc-macro-error-attr v1.0.4 (proc-macro)
+proc-macro2 v1.0.107 (*)
+quote v1.0.47 (*)
+version_check v0.9.5
+proc-macro2 v1.0.107 (*)
+quote v1.0.47 (*)
+syn v1.0.109
+proc-macro2 v1.0.107 (*)
+unicode-ident v1.0.26
+version_check v0.9.5
+proc-macro2 v1.0.107 (*)
+quote v1.0.47 (*)
+syn v2.0.119 (*)
+scopeguard v1.2.0
+strum v0.28.0
+strum_macros v0.28.0 (proc-macro)
+heck v0.5.0
+proc-macro2 v1.0.107 (*)
+quote v1.0.47 (*)
+syn v2.0.119 (*)
+thiserror v2.0.21 (*)
+windows v0.62.2 (*)
+windows-core v0.62.2 (*)
+windows-implement v0.60.2 (proc-macro) (*)
+windows-numerics v0.3.1 (*)
+xml v1.4.0
+flate2 v1.1.10 (*)
+reqwest v0.13.5
+base64 v0.23.1
+bytes v1.12.1
+encoding_rs v0.8.42
+cfg-if v1.0.5
+core_detect v1.0.0
+multiversion_no_op v1.0.0 (proc-macro)
+scopeguard v1.2.0
+simdutf8 v0.1.5
+rustversion v1.0.23 (proc-macro)
+futures-channel v0.3.34
+futures-core v0.3.34
+futures-sink v0.3.34
+futures-core v0.3.34
+futures-util v0.3.34
+futures-core v0.3.34
+futures-io v0.3.34
+futures-sink v0.3.34
+futures-task v0.3.34
+memchr v2.8.3
+pin-project-lite v0.2.17
+slab v0.4.12
+h2 v0.4.20
+atomic-waker v1.1.2
+bytes v1.12.1
+fnv v1.0.7
+futures-core v0.3.34
+futures-sink v0.3.34
+http v1.5.0
+bytes v1.12.1
+itoa v1.0.18
+indexmap v2.14.2 (*)
+slab v0.4.12
+tokio v1.53.2
+bytes v1.12.1
+mio v1.2.4
+windows-sys v0.61.2
+windows-link v0.2.1
+pin-project-lite v0.2.17
+socket2 v0.6.5
+windows-sys v0.61.2 (*)
+windows-sys v0.61.2 (*)
+tokio-util v0.7.20
+bytes v1.12.1
+futures-core v0.3.34
+futures-sink v0.3.34
+pin-project-lite v0.2.17
+tokio v1.53.2 (*)
+tracing v0.1.44
+pin-project-lite v0.2.17
+tracing-attributes v0.1.31 (proc-macro)
+proc-macro2 v1.0.107 (*)
+quote v1.0.47 (*)
+syn v2.0.119 (*)
+tracing-core v0.1.36
+once_cell v1.21.4
+http v1.5.0 (*)
+http-body v1.1.0
+bytes v1.12.1
+http v1.5.0 (*)
+http-body-util v0.1.5
+bytes v1.12.1
+futures-core v0.3.34
+http v1.5.0 (*)
+http-body v1.1.0 (*)
+pin-project-lite v0.2.17
+hyper v1.12.0
+atomic-waker v1.1.2
+bytes v1.12.1
+futures-channel v0.3.34 (*)
+futures-core v0.3.34
+h2 v0.4.20 (*)
+http v1.5.0 (*)
+http-body v1.1.0 (*)
+httparse v1.10.1
+itoa v1.0.18
+pin-project-lite v0.2.17
+smallvec v1.16.2
+tokio v1.53.2 (*)
+want v0.3.2
+try-lock v0.2.5
+hyper-rustls v0.27.10
+http v1.5.0 (*)
+hyper v1.12.0 (*)
+hyper-util v0.1.21
+base64 v0.23.1
+bytes v1.12.1
+futures-channel v0.3.34 (*)
+futures-util v0.3.34 (*)
+http v1.5.0 (*)
+http-body v1.1.0 (*)
+httparse v1.10.1
+hyper v1.12.0 (*)
+ipnet v2.12.2
+libc v0.2.190
+percent-encoding v2.3.2
+pin-project-lite v0.2.17
+socket2 v0.6.5 (*)
+tokio v1.53.2 (*)
+tower-service v0.3.3
+tracing v0.1.44 (*)
+windows-registry v0.6.1
+windows-link v0.2.1
+windows-result v0.4.1
+windows-link v0.2.1
+windows-strings v0.5.1
+windows-link v0.2.1
+rustls v0.23.46
+aws-lc-rs v1.18.2
+aws-lc-sys v0.46.0
+cc v1.6.0
+find-msvc-tools v0.1.14
+jobserver v0.1.35
+getrandom v0.4.3
+cfg-if v1.0.5
+rand_core v0.10.1
+shlex v2.0.1
+cmake v0.1.58
+cc v1.6.0 (*)
+dunce v1.0.5
+fs_extra v1.3.0
+untrusted v0.7.1
+zeroize v1.9.1
+zeroize_derive v1.5.0 (proc-macro) (*)
+once_cell v1.21.4
+rustls-pki-types v1.15.1
+zeroize v1.9.1 (*)
+rustls-webpki v0.103.16
+aws-lc-rs v1.18.2 (*)
+rustls-pki-types v1.15.1 (*)
+untrusted v0.9.0
+subtle v2.6.1
+zeroize v1.9.1 (*)
+tokio v1.53.2 (*)
+tokio-rustls v0.26.6
+rustls v0.23.46 (*)
+tokio v1.53.2 (*)
+tower-service v0.3.3
+hyper-util v0.1.21 (*)
+log v0.4.34
+mime v0.3.17
+percent-encoding v2.3.2
+pin-project-lite v0.2.17
+rustls v0.23.46 (*)
+rustls-pki-types v1.15.1 (*)
+rustls-platform-verifier v0.7.1
+log v0.4.34
+rustls v0.23.46 (*)
+windows-sys v0.61.2 (*)
+serde v1.0.229
+serde_core v1.0.229
+serde_derive v1.0.229 (proc-macro) (*)
+serde_json v1.0.154
+itoa v1.0.18
+memchr v2.8.3
+serde_core v1.0.229
+zmij v1.0.23
+serde_urlencoded v0.7.1
+form_urlencoded v1.2.2
+percent-encoding v2.3.2
+itoa v1.0.18
+ryu v1.0.23
+serde v1.0.229 (*)
+sync_wrapper v1.0.2
+futures-core v0.3.34
+tokio v1.53.2 (*)
+tokio-rustls v0.26.6 (*)
+tower v0.5.3
+futures-core v0.3.34
+futures-util v0.3.34 (*)
+pin-project-lite v0.2.17
+sync_wrapper v1.0.2 (*)
+tokio v1.53.2 (*)
+tower-layer v0.3.3
+tower-service v0.3.3
+tower-http v0.6.11
+bitflags v2.13.2
+bytes v1.12.1
+futures-util v0.3.34 (*)
+http v1.5.0 (*)
+http-body v1.1.0 (*)
+pin-project-lite v0.2.17
+tower v0.5.3 (*)
+tower-layer v0.3.3
+tower-service v0.3.3
+url v2.5.8
+form_urlencoded v1.2.2 (*)
+idna v1.1.0
+idna_adapter v1.2.2
+icu_normalizer v2.3.0
+icu_collections v2.3.0
+displaydoc v0.2.7 (proc-macro) (*)
+potential_utf v0.1.6
+zerovec v0.11.9
+yoke v0.8.4
+stable_deref_trait v1.2.1
+yoke-derive v0.8.4 (proc-macro) (*)
+zerofrom v0.1.8
+zerofrom-derive v0.1.8 (proc-macro) (*)
+zerofrom v0.1.8 (*)
+zerovec-derive v0.11.7 (proc-macro) (*)
+utf8_iter v1.0.4
+yoke v0.8.4 (*)
+zerofrom v0.1.8 (*)
+zerovec v0.11.9 (*)
+icu_normalizer_data v2.3.0
+icu_provider v2.3.1
+displaydoc v0.2.7 (proc-macro) (*)
+icu_locale_core v2.3.0
+displaydoc v0.2.7 (proc-macro) (*)
+litemap v0.8.3
+tinystr v0.8.4
+displaydoc v0.2.7 (proc-macro) (*)
+zerovec v0.11.9 (*)
+writeable v0.6.4
+zerovec v0.11.9 (*)
+writeable v0.6.4
+yoke v0.8.4 (*)
+zerofrom v0.1.8 (*)
+zerotrie v0.2.5
+displaydoc v0.2.7 (proc-macro) (*)
+yoke v0.8.4 (*)
+zerofrom v0.1.8 (*)
+zerovec v0.11.9 (*)
+smallvec v1.16.2
+zerovec v0.11.9 (*)
+icu_properties v2.3.0
+displaydoc v0.2.7 (proc-macro) (*)
+icu_collections v2.3.0 (*)
+icu_locale_core v2.3.0 (*)
+icu_properties_data v2.3.0
+icu_provider v2.3.1 (*)
+zerotrie v0.2.5 (*)
+zerovec v0.11.9 (*)
+smallvec v1.16.2
+utf8_iter v1.0.4
+percent-encoding v2.3.2
+tower-service v0.3.3
+url v2.5.8 (*)
+sigstore-trust-root v0.6.6
+base64 v0.22.1
+chrono v0.4.45
+num-traits v0.2.19
+autocfg v1.5.1
+serde v1.0.229 (*)
+windows-link v0.2.1
+hex v0.4.3
+rustls-pki-types v1.15.1 (*)
+serde v1.0.229 (*)
+serde_json v1.0.154 (*)
+sigstore-crypto v0.6.6
+aws-lc-rs v1.18.2 (*)
+base64 v0.22.1
+const-oid v0.9.6
+der v0.7.10
+const-oid v0.9.6
+der_derive v0.7.3 (proc-macro)
+proc-macro2 v1.0.107 (*)
+quote v1.0.47 (*)
+syn v2.0.119 (*)
+flagset v0.4.7
+pem-rfc7468 v0.7.0
+base64ct v1.8.3
+zeroize v1.9.1 (*)
+digest v0.10.7
+block-buffer v0.10.4
+generic-array v0.14.7
+typenum v1.20.1
+version_check v0.9.5
+crypto-common v0.1.7
+generic-array v0.14.7 (*)
+typenum v1.20.1
+pem v3.0.6
+base64 v0.22.1
+rand_core v0.10.1
+sha2 v0.10.9
+cfg-if v1.0.5
+cpufeatures v0.2.17
+digest v0.10.7 (*)
+signature v2.2.0
+rand_core v0.6.4
+sigstore-types v0.6.6
+base64 v0.22.1
+chrono v0.4.45 (*)
+hex v0.4.3
+pem v3.0.6 (*)
+serde v1.0.229 (*)
+serde_json v1.0.154 (*)
+thiserror v2.0.21
+thiserror-impl v2.0.21 (proc-macro) (*)
+spki v0.7.3
+der v0.7.10 (*)
+thiserror v2.0.21 (*)
+tracing v0.1.44 (*)
+x509-cert v0.2.5
+const-oid v0.9.6
+der v0.7.10 (*)
+sha1 v0.10.7
+cfg-if v1.0.5
+cpufeatures v0.2.17
+digest v0.10.7 (*)
+signature v2.2.0 (*)
+spki v0.7.3 (*)
+tls_codec v0.4.2
+tls_codec_derive v0.4.2 (proc-macro)
+proc-macro2 v1.0.107 (*)
+quote v1.0.47 (*)
+syn v2.0.119 (*)
+zeroize v1.9.1 (*)
+sigstore-types v0.6.6 (*)
+thiserror v2.0.21 (*)
+x509-cert v0.2.5 (*)
+sigstore-types v0.6.6 (*)
+sigstore-verify v0.6.6
+base64 v0.22.1
+chrono v0.4.45 (*)
+cms v0.2.3
+const-oid v0.9.6
+der v0.7.10 (*)
+spki v0.7.3 (*)
+x509-cert v0.2.5 (*)
+const-oid v0.9.6
+hex v0.4.3
+pem v3.0.6 (*)
+rustls-pki-types v1.15.1 (*)
+rustls-webpki v0.103.16 (*)
+serde v1.0.229 (*)
+serde_json v1.0.154 (*)
+serde_json_canonicalizer v0.3.2
+ryu-js v1.0.3
+serde v1.0.229 (*)
+serde_json v1.0.154 (*)
+sigstore-bundle v0.6.6
+base64 v0.22.1
+hex v0.4.3
+serde v1.0.229 (*)
+serde_json v1.0.154 (*)
+sigstore-crypto v0.6.6 (*)
+sigstore-merkle v0.6.6
+base64 v0.22.1
+hex v0.4.3
+sigstore-crypto v0.6.6 (*)
+sigstore-types v0.6.6 (*)
+thiserror v2.0.21 (*)
+sigstore-rekor v0.6.6
+base64 v0.22.1
+hex v0.4.3
+reqwest v0.13.5 (*)
+serde v1.0.229 (*)
+serde_json v1.0.154 (*)
+sigstore-crypto v0.6.6 (*)
+sigstore-merkle v0.6.6 (*)
+sigstore-types v0.6.6 (*)
+thiserror v2.0.21 (*)
+url v2.5.8 (*)
+sigstore-tsa v0.6.6
+aws-lc-rs v1.18.2 (*)
+base64 v0.22.1
+chrono v0.4.45 (*)
+cmpv2 v0.2.0
+crmf v0.2.0
+cms v0.2.3 (*)
+der v0.7.10 (*)
+spki v0.7.3 (*)
+x509-cert v0.2.5 (*)
+der v0.7.10 (*)
+spki v0.7.3 (*)
+x509-cert v0.2.5 (*)
+cms v0.2.3 (*)
+const-oid v0.9.6
+der v0.7.10 (*)
+hex v0.4.3
+rand v0.10.3
+chacha20 v0.10.2
+cfg-if v1.0.5
+cpufeatures v0.3.1
+rand_core v0.10.1
+getrandom v0.4.3 (*)
+rand_core v0.10.1
+reqwest v0.13.5 (*)
+rustls-pki-types v1.15.1 (*)
+rustls-webpki v0.103.16 (*)
+sigstore-crypto v0.6.6 (*)
+sigstore-types v0.6.6 (*)
+thiserror v2.0.21 (*)
+tracing v0.1.44 (*)
+x509-cert v0.2.5 (*)
+x509-tsp v0.1.0
+cmpv2 v0.2.0 (*)
+cms v0.2.3 (*)
+der v0.7.10 (*)
+sigstore-types v0.6.6 (*)
+thiserror v2.0.21 (*)
+sigstore-crypto v0.6.6 (*)
+sigstore-merkle v0.6.6 (*)
+sigstore-rekor v0.6.6 (*)
+sigstore-trust-root v0.6.6 (*)
+sigstore-tsa v0.6.6 (*)
+sigstore-types v0.6.6 (*)
+thiserror v2.0.21 (*)
+tls_codec v0.4.2 (*)
+tracing v0.1.44 (*)
+x509-cert v0.2.5 (*)
+tar v0.4.46
+filetime v0.2.29
+cfg-if v1.0.5
+winsafe v0.0.29
+craft-ui v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-update v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+chrono v0.4.45 (*)
+craft-host v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-theme v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-ui v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+dunce v1.0.5
+egui v0.37.0 (https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908) (*)
+flate2 v1.1.10 (*)
+image v0.25.10 (*)
+log v0.4.34
+semver v1.0.28
+serde_core v1.0.229
+serde v1.0.229 (*)
+serde_json v1.0.154 (*)
+sha2 v0.10.9 (*)
+tempfile v3.27.0 (*)
+ureq v3.5.0
+base64 v0.23.1
+flate2 v1.1.10 (*)
+log v0.4.34
+percent-encoding v2.3.2
+rustls v0.23.46
+log v0.4.34
+once_cell v1.21.4
+ring v0.17.14
+cfg-if v1.0.5
+getrandom v0.2.17
+cfg-if v1.0.5
+untrusted v0.9.0
+cc v1.6.0 (*)
+rustls-pki-types v1.15.1
+zeroize v1.9.1 (*)
+rustls-webpki v0.103.16
+ring v0.17.14 (*)
+rustls-pki-types v1.15.1 (*)
+untrusted v0.9.0
+subtle v2.6.1
+zeroize v1.9.1 (*)
+rustls-pki-types v1.15.1 (*)
+rustls-platform-verifier v0.7.1
+log v0.4.34
+rustls v0.23.46 (*)
+windows-sys v0.61.2 (*)
+ureq-proto v0.6.5
+base64 v0.23.1
+http v1.5.0
+bytes v1.12.1
+itoa v1.0.18
+httparse v1.10.1
+log v0.4.34
+utf8-zero v0.8.1
+verifysign v1.0.1
+windows-sys v0.61.2 (*)
+winreg v0.55.0
+cfg-if v1.0.5
+windows-sys v0.59.0
+windows-targets v0.52.6
+windows_x86_64_msvc v0.52.6
+winsafe v0.0.29
+zip v9.8.2
+constant_time_eq v0.6.2
+rustversion v1.0.23 (proc-macro)
+crc32fast v1.5.2 (*)
+flate2 v1.1.10 (*)
+getrandom v0.4.3 (*)
+indexmap v2.14.2 (*)
+memchr v2.8.3
+typed-path v0.13.0
+windows-sys v0.61.2 (*)
+zeroize v1.9.1 (*)
+zopfli v0.8.3
+bumpalo v3.20.3
+crc32fast v1.5.2 (*)
+log v0.4.34
+simd-adler32 v0.3.10
+eframe v0.37.0 (https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908)
+ahash v0.8.12 (*)
+document-features v0.2.12 (proc-macro)
+litrs v1.0.0
+egui v0.37.0 (https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908) (*)
+egui-wgpu v0.37.0 (https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908)
+ahash v0.8.12 (*)
+bytemuck v1.25.2 (*)
+document-features v0.2.12 (proc-macro) (*)
+egui v0.37.0 (https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908) (*)
+epaint v0.37.0 (https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908) (*)
+log v0.4.34
+profiling v1.0.18
+thiserror v2.0.21 (*)
+type-map v0.5.1
+rustc-hash v2.1.3
+web-time v1.1.0
+wgpu v30.0.1
+arrayvec v0.7.8 (*)
+bitflags v2.13.2
+bytemuck v1.25.2 (*)
+cfg-if v1.0.5
+document-features v0.2.12 (proc-macro) (*)
+hashbrown v0.17.1 (*)
+log v0.4.34
+parking_lot v0.12.5 (*)
+profiling v1.0.18
+raw-window-handle v0.6.2
+smallvec v1.16.2 (*)
+static_assertions v1.1.0
+wgpu-core v30.0.1
+arrayvec v0.7.8 (*)
+bit-set v0.10.0
+bit-vec v0.9.1
+bit-vec v0.9.1
+bitflags v2.13.2
+bytemuck v1.25.2 (*)
+document-features v0.2.12 (proc-macro) (*)
+hashbrown v0.17.1 (*)
+indexmap v2.14.2 (*)
+log v0.4.34
+naga v30.0.1
+arrayvec v0.7.8 (*)
+bit-set v0.10.0 (*)
+bitflags v2.13.2
+cfg-if v1.0.5
+codespan-reporting v0.13.1
+unicode-width v0.2.2
+half v2.7.1
+cfg-if v1.0.5
+num-traits v0.2.19 (*)
+zerocopy v0.8.61 (*)
+hashbrown v0.17.1 (*)
+indexmap v2.14.2 (*)
+libm v0.2.16
+log v0.4.34
+naga-types v30.0.1
+hashbrown v0.17.1 (*)
+indexmap v2.14.2 (*)
+rustc-hash v1.1.0
+thiserror v2.0.21 (*)
+num-traits v0.2.19 (*)
+once_cell v1.21.4
+rustc-hash v1.1.0
+spirv v0.4.0+sdk-1.4.341.0
+bitflags v2.13.2
+thiserror v2.0.21 (*)
+unicode-ident v1.0.26
+cfg_aliases v0.2.2
+naga-types v30.0.1 (*)
+once_cell v1.21.4
+parking_lot v0.12.5 (*)
+profiling v1.0.18
+raw-window-handle v0.6.2
+rustc-hash v1.1.0
+smallvec v1.16.2 (*)
+thiserror v2.0.21 (*)
+wgpu-core-deps-windows-linux-android v30.0.1
+wgpu-hal v30.0.1
+arrayvec v0.7.8 (*)
+ash v0.38.0+1.3.281
+libloading v0.8.9
+windows-link v0.2.1
+bit-set v0.10.0 (*)
+bitflags v2.13.2
+bytemuck v1.25.2 (*)
+cfg-if v1.0.5
+glow v0.17.0
+glutin_wgl_sys v0.6.1
+gl_generator v0.14.0
+khronos_api v3.1.0
+log v0.4.34
+xml-rs v0.8.29
+gpu-allocator v0.28.0
+ash v0.38.0+1.3.281 (*)
+hashbrown v0.16.1
+allocator-api2 v0.2.21
+equivalent v1.0.2
+foldhash v0.2.0
+log v0.4.34
+presser v0.3.1
+thiserror v2.0.21 (*)
+windows v0.62.2 (*)
+hashbrown v0.17.1 (*)
+khronos-egl v6.0.0
+libc v0.2.190
+libloading v0.8.9 (*)
+libloading v0.8.9 (*)
+log v0.4.34
+naga v30.0.1 (*)
+naga-types v30.0.1 (*)
+once_cell v1.21.4
+ordered-float v5.5.0
+num-traits v0.2.19 (*)
+parking_lot v0.12.5 (*)
+profiling v1.0.18
+range-alloc v0.1.5
+raw-window-handle v0.6.2
+renderdoc-sys v1.1.0
+smallvec v1.16.2 (*)
+static_assertions v1.1.0
+thiserror v2.0.21 (*)
+wgpu-naga-bridge v30.0.1
+naga v30.0.1 (*)
+wgpu-types v30.0.1
+bitflags v2.13.2
+bytemuck v1.25.2 (*)
+log v0.4.34
+naga-types v30.0.1 (*)
+raw-window-handle v0.6.2
+static_assertions v1.1.0
+wgpu-types v30.0.1 (*)
+windows v0.62.2 (*)
+windows-core v0.62.2 (*)
+windows-result v0.4.1 (*)
+cfg_aliases v0.2.2
+wgpu-hal v30.0.1 (*)
+wgpu-naga-bridge v30.0.1 (*)
+wgpu-types v30.0.1 (*)
+cfg_aliases v0.2.2
+wgpu-hal v30.0.1 (*)
+wgpu-types v30.0.1 (*)
+cfg_aliases v0.2.2
+winit v0.30.13 (https://github.com/storytold/winit.git?rev=a517b3846ee8457d84ee4975110bfda6797c44dc#a517b384)
+bitflags v2.13.2
+cursor-icon v1.2.0
+dpi v0.1.2
+raw-window-handle v0.6.2
+smol_str v0.2.2
+tracing v0.1.44
+pin-project-lite v0.2.17
+tracing-core v0.1.36
+unicode-segmentation v1.13.3
+windows-sys v0.52.0
+windows-targets v0.52.6 (*)
+cfg_aliases v0.2.2
+egui-winit v0.37.0 (https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908)
+accesskit_winit v0.34.1
+accesskit v0.25.1 (*)
+accesskit_windows v0.35.1
+accesskit v0.25.1 (*)
+accesskit_consumer v0.39.1
+accesskit v0.25.1 (*)
+hashbrown v0.17.1 (*)
+hashbrown v0.17.1 (*)
+static_assertions v1.1.0
+windows v0.62.2 (*)
+windows-core v0.62.2 (*)
+raw-window-handle v0.6.2
+winit v0.30.13 (https://github.com/storytold/winit.git?rev=a517b3846ee8457d84ee4975110bfda6797c44dc#a517b384) (*)
+arboard v3.7.0 (*)
+bytemuck v1.25.2 (*)
+egui v0.37.0 (https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908) (*)
+image v0.25.10 (*)
+log v0.4.34
+profiling v1.0.18
+raw-window-handle v0.6.2
+web-time v1.1.0
+windows-sys v0.61.2 (*)
+winit v0.30.13 (https://github.com/storytold/winit.git?rev=a517b3846ee8457d84ee4975110bfda6797c44dc#a517b384) (*)
+image v0.25.10 (*)
+log v0.4.34
+parking_lot v0.12.5 (*)
+pollster v1.0.1
+profiling v1.0.18
+raw-window-handle v0.6.2
+static_assertions v1.1.0
+web-time v1.1.0
+windows-sys v0.61.2 (*)
+winit v0.30.13 (https://github.com/storytold/winit.git?rev=a517b3846ee8457d84ee4975110bfda6797c44dc#a517b384) (*)
+egui v0.37.0 (https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908) (*)
+gridcraft-engine v0.20.0 (<LunaGrid-source>\crates\engine)
+cap-std v4.0.3
+cap-primitives v4.0.3
+ambient-authority v0.0.2
+fs-set-times v0.20.3
+io-lifetimes v2.0.4
+windows-sys v0.59.0 (*)
+io-extras v0.19.0
+io-lifetimes v3.0.1
+windows-sys v0.59.0 (*)
+io-lifetimes v3.0.1
+ipnet v2.12.2
+maybe-owned v0.3.4
+windows-sys v0.61.2 (*)
+winx v0.36.4
+bitflags v2.13.2
+windows-sys v0.59.0 (*)
+io-extras v0.19.0 (*)
+io-lifetimes v3.0.1
+craft-csv v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+thiserror v2.0.21 (*)
+craft-gridcraft-format v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+serde v1.0.229 (*)
+serde_json v1.0.154 (*)
+thiserror v2.0.21 (*)
+getrandom v0.4.3 (*)
+gridcraft-calc v0.20.0 (<LunaGrid-source>\crates\calc)
+gridcraft-core v0.20.0 (<LunaGrid-source>\crates\core)
+chrono v0.4.45 (*)
+serde v1.0.229 (*)
+thiserror v2.0.21 (*)
+gridcraft-formula v0.20.0 (<LunaGrid-source>\crates\formula)
+gridcraft-core v0.20.0 (<LunaGrid-source>\crates\core) (*)
+serde v1.0.229 (*)
+thiserror v2.0.21 (*)
+gridcraft-functions v0.20.0 (<LunaGrid-source>\crates\functions)
+gridcraft-core v0.20.0 (<LunaGrid-source>\crates\core) (*)
+regex v1.13.1
+aho-corasick v1.1.5
+memchr v2.8.3
+memchr v2.8.3
+regex-automata v0.4.18
+aho-corasick v1.1.5 (*)
+memchr v2.8.3
+regex-syntax v0.8.11
+regex-syntax v0.8.11
+gridcraft-model v0.20.0 (<LunaGrid-source>\crates\model)
+gridcraft-core v0.20.0 (<LunaGrid-source>\crates\core) (*)
+gridcraft-formula v0.20.0 (<LunaGrid-source>\crates\formula) (*)
+gridcraft-math v0.20.0 (<LunaGrid-source>\crates\math)
+ratex-font v0.1.14
+phf v0.11.3
+phf_macros v0.11.3 (proc-macro)
+phf_generator v0.11.3
+phf_shared v0.11.3
+siphasher v1.0.4
+rand v0.8.8
+rand_core v0.6.4
+phf_shared v0.11.3 (*)
+proc-macro2 v1.0.107 (*)
+quote v1.0.47 (*)
+syn v2.0.119 (*)
+phf_shared v0.11.3
+siphasher v1.0.4
+ratex-types v0.1.14
+serde v1.0.229 (*)
+ratex-layout v0.1.14
+ratex-font v0.1.14 (*)
+ratex-parser v0.1.14
+fancy-regex v0.14.0
+bit-set v0.8.0
+bit-vec v0.8.0
+regex-automata v0.4.18 (*)
+regex-syntax v0.8.11
+ratex-font v0.1.14 (*)
+ratex-lexer v0.1.14
+ratex-types v0.1.14 (*)
+serde v1.0.229 (*)
+thiserror v1.0.69
+thiserror-impl v1.0.69 (proc-macro)
+proc-macro2 v1.0.107 (*)
+quote v1.0.47 (*)
+syn v2.0.119 (*)
+ratex-types v0.1.14 (*)
+regex v1.13.1 (*)
+regex-lite v0.1.9
+serde v1.0.229 (*)
+serde_json v1.0.154 (*)
+thiserror v1.0.69 (*)
+unicode-normalization v0.1.26
+tinyvec v1.13.3
+ratex-types v0.1.14 (*)
+serde_json v1.0.154 (*)
+ratex-parser v0.1.14 (*)
+ratex-types v0.1.14 (*)
+serde v1.0.229 (*)
+serde_json v1.0.154 (*)
+sha1 v0.11.0
+cfg-if v1.0.5
+cpufeatures v0.3.1
+digest v0.11.3
+block-buffer v0.12.1
+hybrid-array v0.4.15
+typenum v1.20.1
+const-oid v0.10.3
+crypto-common v0.2.2
+hybrid-array v0.4.15 (*)
+ctutils v0.4.8
+cmov v0.5.4
+sha2 v0.11.1
+cfg-if v1.0.5
+cpufeatures v0.3.1
+digest v0.11.3 (*)
+thiserror v2.0.21 (*)
+gridcraft-numfmt v0.20.0 (<LunaGrid-source>\crates\numfmt)
+gridcraft-core v0.20.0 (<LunaGrid-source>\crates\core) (*)
+log v0.4.34
+gridcraft-chart v0.20.0 (<LunaGrid-source>\crates\chart)
+gridcraft-calc v0.20.0 (<LunaGrid-source>\crates\calc) (*)
+gridcraft-core v0.20.0 (<LunaGrid-source>\crates\core) (*)
+gridcraft-formula v0.20.0 (<LunaGrid-source>\crates\formula) (*)
+gridcraft-model v0.20.0 (<LunaGrid-source>\crates\model) (*)
+gridcraft-numfmt v0.20.0 (<LunaGrid-source>\crates\numfmt) (*)
+serde v1.0.229 (*)
+gridcraft-core v0.20.0 (<LunaGrid-source>\crates\core) (*)
+gridcraft-formula v0.20.0 (<LunaGrid-source>\crates\formula) (*)
+gridcraft-functions v0.20.0 (<LunaGrid-source>\crates\functions) (*)
+gridcraft-math v0.20.0 (<LunaGrid-source>\crates\math) (*)
+gridcraft-model v0.20.0 (<LunaGrid-source>\crates\model) (*)
+gridcraft-numfmt v0.20.0 (<LunaGrid-source>\crates\numfmt) (*)
+gridcraft-pdf v0.20.0 (<LunaGrid-source>\crates\pdf)
+craft-pdf v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-stream-codecs v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+fax v0.2.7
+hayro-ccitt v0.3.0
+hayro-jbig2 v0.3.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+hayro-ccitt v0.3.0
+thiserror v2.0.21 (*)
+harfrust v0.12.0 (*)
+skrifa v0.44.0 (*)
+unicode-bidi v0.3.18
+sha2 v0.11.1
+cfg-if v1.0.5
+cpufeatures v0.3.1
+digest v0.11.3
+block-buffer v0.12.1
+hybrid-array v0.4.15
+typenum v1.20.1
+crypto-common v0.2.2
+hybrid-array v0.4.15 (*)
+skrifa v0.44.0
+bytemuck v1.25.2
+bytemuck_derive v1.12.1 (proc-macro) (*)
+read-fonts v0.41.0
+bytemuck v1.25.2 (*)
+font-types v0.12.6
+bytemuck v1.25.2 (*)
+once_cell v1.21.4
+gridcraft-xlsx v0.20.0 (<LunaGrid-source>\crates\xlsx)
+craft-cfb v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+craft-csv v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-drawingml v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+chrono v0.4.45 (*)
+craft-xml v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+kurbo v0.13.1 (*)
+log v0.4.34
+serde v1.0.229 (*)
+craft-math v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+craft-xml v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+roxmltree v0.21.2 (*)
+serde v1.0.229 (*)
+craft-ods v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+craft-odf v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+aes v0.9.3
+cipher v0.5.2
+crypto-common v0.2.2 (*)
+inout v0.2.2
+hybrid-array v0.4.15 (*)
+cpubits v0.1.1
+cpufeatures v0.3.1
+base64 v0.23.1
+craft-xml v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-zip v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+flate2 v1.1.10 (*)
+thiserror v2.0.21 (*)
+zip v9.8.2 (*)
+flate2 v1.1.10 (*)
+getrandom v0.3.4 (*)
+hmac v0.13.0
+digest v0.11.3 (*)
+sha1 v0.11.0 (*)
+sha2 v0.11.1 (*)
+thiserror v2.0.21 (*)
+zeroize v1.9.1 (*)
+craft-sheet v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+craft-xml v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+thiserror v2.0.21 (*)
+craft-offcrypto v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+aes v0.9.3 (*)
+base64 v0.23.1
+craft-cfb v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+craft-xml v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+getrandom v0.3.4 (*)
+hmac v0.13.0 (*)
+sha1 v0.11.0 (*)
+sha2 v0.11.1 (*)
+thiserror v2.0.21 (*)
+zeroize v1.9.1 (*)
+craft-opc v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+craft-xml v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-zip v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+log v0.4.34
+thiserror v2.0.21 (*)
+craft-xls v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+craft-cfb v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+craft-sheet v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+md-5 v0.10.6
+cfg-if v1.0.5
+digest v0.10.7 (*)
+miniz_oxide v0.9.1 (*)
+sha1 v0.10.7
+cfg-if v1.0.5
+cpufeatures v0.2.17
+digest v0.10.7 (*)
+thiserror v2.0.21 (*)
+craft-xlsx v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+craft-drawingml v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-opc v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-sheet v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+craft-xml v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+thiserror v2.0.21 (*)
+craft-xml v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+gridcraft-core v0.20.0 (<LunaGrid-source>\crates\core) (*)
+gridcraft-formula v0.20.0 (<LunaGrid-source>\crates\formula) (*)
+gridcraft-math v0.20.0 (<LunaGrid-source>\crates\math) (*)
+gridcraft-model v0.20.0 (<LunaGrid-source>\crates\model) (*)
+quick-xml v0.42.0
+memchr v2.8.3
+sha2 v0.11.1 (*)
+thiserror v2.0.21 (*)
+zip v9.8.2 (*)
+image v0.25.10 (*)
+log v0.4.34
+serde v1.0.229 (*)
+serde_json v1.0.154 (*)
+thiserror v2.0.21 (*)
+unicode-segmentation v1.13.3
+web-time v1.1.0
+gridcraft-mcp v0.20.0 (<LunaGrid-source>\crates\mcp)
+craft-automation v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-control v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-mcp-server v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3)
+serde_json v1.0.154 (*)
+gridcraft-engine v0.20.0 (<LunaGrid-source>\crates\engine) (*)
+log v0.4.34
+serde_json v1.0.154 (*)
+gridcraft-sandbox v0.20.0 (<LunaGrid-source>\crates\sandbox)
+thiserror v2.0.21 (*)
+gridcraft-ui-egui v0.20.0 (<LunaGrid-source>\crates\ui-egui)
+craft-automation v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-behavior v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-control v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-host v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-keymap v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-print v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-theme v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-ui v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-update v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+craft-window v0.1.0 (https://github.com/storytold/craft-libs?rev=842aedc3b7fdd1500d095ba4fd62a7b60e8b04da#842aedc3) (*)
+egui v0.37.0 (https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908) (*)
+egui_extras v0.37.0 (https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908)
+ahash v0.8.12 (*)
+egui v0.37.0 (https://github.com/storytold/egui.git?rev=b9770908e0f304896f9658d239a7b29cf8af1564#b9770908) (*)
+enum-map v3.1.0
+enum-map-derive v1.0.1 (proc-macro)
+proc-macro2 v1.0.107 (*)
+quote v1.0.47 (*)
+syn v3.0.6 (*)
+itertools v0.15.0 (*)
+log v0.4.34
+profiling v1.0.18
+gridcraft-chart v0.20.0 (<LunaGrid-source>\crates\chart) (*)
+gridcraft-engine v0.20.0 (<LunaGrid-source>\crates\engine) (*)
+image v0.25.10 (*)
+log v0.4.34
+serde v1.0.229 (*)
+serde_json v1.0.154 (*)
+skrifa v0.44.0 (*)
+sys-locale v0.3.2
+unicode-bidi v0.3.18
+web-time v1.1.0
+serde_json v1.0.154 (*)
+toml v1.1.6+spec-1.1.0 (*)
+image v0.25.10 (*)
+log v0.4.34
+pollster v1.0.1
+rfd v0.17.2
+log v0.4.34
+raw-window-handle v0.6.2
+windows-sys v0.61.2 (*)
+serde_json v1.0.154 (*)
+winsafe v0.0.29
+winresource v0.1.34
+toml v1.1.6+spec-1.1.0 (*)
+version_check v0.9.5

@@ -1,0 +1,43 @@
+# Copyright (c) 2026 LunaGrid contributors. MIT OR Apache-2.0.
+name: LunaGrid Windows test installer
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: windows-2025
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Prepare Rust on the build runner
+        shell: pwsh
+        run: |
+          rustup toolchain install 1.95.0 --profile minimal --target x86_64-pc-windows-msvc
+          if ($LASTEXITCODE -ne 0) { throw 'Rust toolchain installation failed' }
+          rustup override set 1.95.0
+          if ($LASTEXITCODE -ne 0) { throw 'Rust override failed' }
+          rustc --version
+      - name: Prepare NSIS on the build runner
+        shell: pwsh
+        run: |
+          $nsis = Join-Path ${env:ProgramFiles(x86)} 'NSIS\makensis.exe'
+          if (-not (Get-Command makensis.exe -ErrorAction SilentlyContinue) -and -not (Test-Path $nsis)) {
+            choco install nsis --yes --no-progress
+            if ($LASTEXITCODE -ne 0) { throw 'NSIS installation failed' }
+          }
+      - name: Compile LunaGrid and package both languages
+        shell: pwsh
+        run: ./packaging/lunagrid/Build-Setup.ps1
+      - name: Upload private test installer and license review
+        uses: actions/upload-artifact@v4
+        with:
+          name: LunaGrid-Windows-x64-test-installer
+          path: |
+            target/lunagrid-setup/LunaGrid-Setup.exe
+            target/lunagrid-setup/SHA256SUMS.txt
+            target/lunagrid-setup/payload/legal/
+          if-no-files-found: error
+          retention-days: 7

@@ -1,0 +1,1 @@
+641fdaaa40d0cd6e249cf1671c2240beff1a3ece578062cf43e750779e8db2b3  sigstore-rekor-0.6.6.crate

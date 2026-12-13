@@ -1,0 +1,1 @@
+d30aff69036e4579b416956e9ba68cec45b793116f78f10842d04c7f8b924bab  sigstore-verify-0.6.6.crate

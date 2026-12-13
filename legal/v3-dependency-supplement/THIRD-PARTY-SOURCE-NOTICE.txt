@@ -1,0 +1,12 @@
+LunaGrid third-party source availability notice
+
+LunaGrid's original application code remains MIT OR Apache-2.0. Separately licensed components retain their own terms.
+
+The following exact crates.io source archives are supplied under Mozilla Public License 2.0 in the mpl-source directory:
+- option-ext 0.2.0 — https://crates.io/crates/option-ext/0.2.0
+- colored 2.2.0 — https://crates.io/crates/colored/2.2.0 (included conservatively; not in the supplied Windows normal/build dependency tree)
+
+The archives include the upstream source and license notices and match the locked registry checksums. No modifications to these dependencies are known; verify against the actual build inputs before release. See mpl-source/SHA256SUMS.txt.
+MPL 2.0 license: https://www.mozilla.org/en-US/MPL/2.0/
+
+When distributing the executable, include this notice and these source archives in the installed legal directory and make them available with the release. Preserve all original upstream and third-party notices. This supplement does not change the license of LunaGrid or relicense third-party software.

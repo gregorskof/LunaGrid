@@ -1,0 +1,10 @@
+LunaGrid installer definition copyright (c) 2026 LunaGrid contributors.
+MIT OR Apache-2.0. See the accompanying application licenses.
+
+The graphical installer is built with unmodified NSIS (Nullsoft Scriptable
+Install System) and its Modern UI. NSIS contributors are separate from
+LunaGrid. See https://nsis.sourceforge.io/License for the applicable terms
+and copyright notices. The setup script selects zlib compression rather than
+NSIS's separately licensed LZMA module. The build copies the installed NSIS
+license documentation where available. Review the exact tool distribution,
+plugins and output before publishing commercially or publicly.

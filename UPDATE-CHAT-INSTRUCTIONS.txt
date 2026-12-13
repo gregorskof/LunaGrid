@@ -1,0 +1,13 @@
+LunaGrid chat update — private Windows test preview
+
+1. Close LunaGrid. Back up your existing source and any workbooks.
+2. Extract this ZIP into C:\Users\Gregor\Desktop\LunaGrid (the folder containing Cargo.toml).
+   Allow replacements. Do not copy the existing project into a new directory.
+3. Keep target, .cargo, Cargo.toml and Cargo.lock. In particular keep target\lunagrid-build, the cache used by the installer script.
+4. From the project root run:
+   powershell -NoProfile -ExecutionPolicy Bypass -File .\packaging\lunagrid\Build-Setup.ps1 -OutputDirectory .\target\lunagrid-setup-chat-v3
+5. If successful, run target\lunagrid-setup-chat-v3\LunaGrid-Setup.exe.
+   If that output folder exists from an unsuccessful attempt, choose a fresh output directory instead.
+6. In AI Assistant > Connection settings enter provider, model and API key, then click Save connection securely. Use New chat / Delete chat to manage local history. Attach file lets you select supported files; approve transmission and each proposed workbook action.
+
+Test with non-sensitive data. This source update is not a compiled or tested Windows release. DPAPI persistence is Windows-only; use one app window for chat history. Supported attachments: XLSX/XLS/XLSB/ODS/UTF-8 CSV/TSV/TXT/MD/JSON, 3 files per request, max 8 MB each, bounded extracts. No PDF, DOCX or images. Replies may include attachment data and are saved locally; provider-side copies are not removed when deleting chats. No new Rust dependencies. Original license files and Cargo.lock are unchanged. Final license audit remains pending.

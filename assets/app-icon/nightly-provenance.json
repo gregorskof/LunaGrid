@@ -1,0 +1,25 @@
+{
+  "generator": "LunaGrid original crescent-and-grid artwork, SVG rendered with CairoSVG; ICO/ICNS generated with Pillow",
+  "license": "MIT OR Apache-2.0",
+  "files": {
+    "gridcraft-1024.png": "15f83ce19ff5662ed1f6cd3f8f6cbd6d2733dabee36c448e0a5b5aab40064c1b",
+    "gridcraft-macos-512.png": "ae0e85fd671b741839d77124c34b47283695dd5434fcfd4f89079feecaa32514",
+    "gridcraft-nightly-1024.png": "57a3b3ff01f8b171537dd1aa94f10dfcd89e11c1e0bb051b6ad5aab80c8d2487",
+    "gridcraft-nightly.icns": "33382f265df8c9df543b44fac07b83413b31a2b9420d6ba36397e3b5507d4814",
+    "gridcraft-nightly.ico": "aa2b21ce6a21ccd61407f5c24130a7254df51e338b9fe00cf1c5e2083ef2abae",
+    "gridcraft-nightly.png": "9146f1816dbfecf92b4212d2f5f3f39eaaa9e70dd2a7b200c22b63acaa6cbd95",
+    "gridcraft-nightly.svg": "3b2c47597a256a56255a4b47810a38f25e6674600e2ea1a3952b07e192070617",
+    "gridcraft.icns": "a688b621d6e8752211dbfdfc53966c636ace1b5a91fdadf4257f909deb4359cc",
+    "gridcraft.ico": "9a9021dca6df2fb33caf335ce3cf57d471b879fd5e3f32f0f55a4bac1285e359",
+    "gridcraft.svg": "dd4791b6898a8a5fa5e075d88f2c0eaa6b63c3fa7393f82439d7820c156cc2a6",
+    "hicolor/128x128/apps/ai.storyteller.gridcraft.png": "cd07b2b46a19db40393cfd9a135017a1216aa4496933b67fce6c0e6072cba66b",
+    "hicolor/16x16/apps/ai.storyteller.gridcraft.png": "48316a2b1a0c3cffb17752ae396ffb4355e1e34e3f13503737213684b1e05e03",
+    "hicolor/24x24/apps/ai.storyteller.gridcraft.png": "b1d400bfa1e17714debed25604f9ef467e5d4e7909c1a18c6d52f3e0761bb055",
+    "hicolor/256x256/apps/ai.storyteller.gridcraft.png": "4753b85575ea84694bfc857bfbbca11807d47ecb95c191855e5c7ebfca278a3e",
+    "hicolor/32x32/apps/ai.storyteller.gridcraft.png": "f5dd64604324e6843c1faee09bdd54a59ddac887208fc5287244ff8389d56e94",
+    "hicolor/48x48/apps/ai.storyteller.gridcraft.png": "c85059c5f9c7316f97ab9989084ec2b385d498f12372e53190e18cae2bc9d4ae",
+    "hicolor/512x512/apps/ai.storyteller.gridcraft.png": "ae0e85fd671b741839d77124c34b47283695dd5434fcfd4f89079feecaa32514",
+    "hicolor/64x64/apps/ai.storyteller.gridcraft.png": "7f962ce79aefb060e1638759098f28e7bfecc0c95f78cbc30cc5de6fe5bcccbe",
+    "hicolor/scalable/apps/ai.storyteller.gridcraft.svg": "dd4791b6898a8a5fa5e075d88f2c0eaa6b63c3fa7393f82439d7820c156cc2a6"
+  }
+}

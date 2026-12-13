@@ -1,0 +1,13 @@
+src/adapter.rs: // Copyright 2022 The AccessKit Authors. All rights reserved.
+src/context.rs: // Copyright 2023 The AccessKit Authors. All rights reserved.
+src/filters.rs: // Copyright 2023 The AccessKit Authors. All rights reserved.
+src/lib.rs: // Copyright 2021 The AccessKit Authors. All rights reserved.
+src/node.rs: // Copyright 2022 The AccessKit Authors. All rights reserved.
+src/node.rs: // Copyright 2021 The Chromium Authors. All rights reserved.
+src/subclass.rs: // Copyright 2022 The AccessKit Authors. All rights reserved.
+src/tests/mod.rs: // Copyright 2022 The AccessKit Authors. All rights reserved.
+src/tests/simple.rs: // Copyright 2022 The AccessKit Authors. All rights reserved.
+src/tests/subclassed.rs: // Copyright 2022 The AccessKit Authors. All rights reserved.
+src/text.rs: // Copyright 2022 The AccessKit Authors. All rights reserved.
+src/util.rs: // Copyright 2022 The AccessKit Authors. All rights reserved.
+src/window_handle.rs: // Copyright 2024 The AccessKit Authors. All rights reserved.

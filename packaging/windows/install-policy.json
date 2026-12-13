@@ -1,0 +1,150 @@
+{
+  "id": "gridcraft",
+  "name": "LunaGrid",
+  "upgradeCode": "A6B99E08-B7E4-4B84-9B63-BEE2A967C470",
+  "sources": [
+    "gridcraft.wxs"
+  ],
+  "icon": "assets/app-icon/gridcraft.ico",
+  "localization": [],
+  "extensions": [],
+  "payloads": [
+    "gridcraft-cli.exe",
+    "gridcraft.exe"
+  ],
+  "registry": [
+    [
+      "-1",
+      "Software\\Microsoft\\Windows\\CurrentVersion\\App Paths\\LunaGrid.exe",
+      "",
+      "[#GridcraftExe]"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\LunaGrid.Workbook",
+      "",
+      "LunaGrid Workbook"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\LunaGrid.Workbook\\DefaultIcon",
+      "",
+      "\"[#GridcraftExe]\",0"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\LunaGrid.Workbook\\shell\\open\\command",
+      "",
+      "\"[#GridcraftExe]\" \"%1\""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\LunaGrid.TextData",
+      "",
+      "LunaGrid Text Data"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\LunaGrid.TextData\\DefaultIcon",
+      "",
+      "\"[#GridcraftExe]\",0"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\LunaGrid.TextData\\shell\\open\\command",
+      "",
+      "\"[#GridcraftExe]\" \"%1\""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\.xlsx\\OpenWithProgids",
+      "LunaGrid.Workbook",
+      "LunaGrid.Workbook"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\.xlsm\\OpenWithProgids",
+      "LunaGrid.Workbook",
+      "LunaGrid.Workbook"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\.xlsb\\OpenWithProgids",
+      "LunaGrid.Workbook",
+      "LunaGrid.Workbook"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\.ods\\OpenWithProgids",
+      "LunaGrid.Workbook",
+      "LunaGrid.Workbook"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\.csv\\OpenWithProgids",
+      "LunaGrid.TextData",
+      "LunaGrid.TextData"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\.tsv\\OpenWithProgids",
+      "LunaGrid.TextData",
+      "LunaGrid.TextData"
+    ],
+    [
+      "-1",
+      "Software\\LunaGrid\\Capabilities",
+      "ApplicationName",
+      "LunaGrid"
+    ],
+    [
+      "-1",
+      "Software\\LunaGrid\\Capabilities",
+      "ApplicationDescription",
+      "Open-source spreadsheet for .xlsx, CSV and TSV files"
+    ],
+    [
+      "-1",
+      "Software\\LunaGrid\\Capabilities\\FileAssociations",
+      ".xlsx",
+      "LunaGrid.Workbook"
+    ],
+    [
+      "-1",
+      "Software\\LunaGrid\\Capabilities\\FileAssociations",
+      ".xlsm",
+      "LunaGrid.Workbook"
+    ],
+    [
+      "-1",
+      "Software\\LunaGrid\\Capabilities\\FileAssociations",
+      ".csv",
+      "LunaGrid.TextData"
+    ],
+    [
+      "-1",
+      "Software\\LunaGrid\\Capabilities\\FileAssociations",
+      ".tsv",
+      "LunaGrid.TextData"
+    ],
+    [
+      "-1",
+      "Software\\RegisteredApplications",
+      "LunaGrid",
+      "Software\\LunaGrid\\Capabilities"
+    ],
+    [
+      "-1",
+      "Software\\LunaGrid\\Installer",
+      "DesktopShortcut",
+      "[DESKTOPSHORTCUT]"
+    ],
+    [
+      "-1",
+      "Software\\LunaGrid\\Installer",
+      "DesktopShortcutComponent",
+      "#1"
+    ]
+  ],
+  "mode": "dualScope"
+}

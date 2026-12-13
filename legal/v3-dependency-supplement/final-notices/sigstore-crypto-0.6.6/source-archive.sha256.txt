@@ -1,0 +1,1 @@
+da90c3d9af638898a5fdc347479b18f950bb0dde11ecf2244f94cd28135da53b  sigstore-crypto-0.6.6.crate
