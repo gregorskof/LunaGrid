@@ -9,7 +9,7 @@ jobs:
     runs-on: windows-2025
     timeout-minutes: 90
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           persist-credentials: false
       - name: Prepare Rust on the build runner
@@ -32,7 +32,7 @@ jobs:
         shell: pwsh
         run: ./packaging/lunagrid/Build-Setup.ps1
       - name: Upload private test installer and license review
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: LunaGrid-Windows-x64-test-installer
           path: |
